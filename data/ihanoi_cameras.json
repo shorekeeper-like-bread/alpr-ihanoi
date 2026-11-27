@@ -1,0 +1,1767 @@
+{
+ "source": "app iHanoi — Camera giao thông",
+ "scanned": "2026-11-26 00:09:28",
+ "count": 220,
+ "cameras": [
+  {
+   "id": "cam_c069_10",
+   "code": "C069.10",
+   "search": "C069.10",
+   "name": "Chu Văn An - Lê Hồng Phong - C069.10-PTZ",
+   "location": "7 P. Chu Văn An, Phung Ba Đình, T...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c057_08",
+   "code": "C057.08",
+   "search": "C057.08",
+   "name": "Quán Thánh - Ca Bc",
+   "location": "",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c058_08",
+   "code": "C058.08",
+   "search": "C058.08",
+   "name": "Quán Thánh - Hàng Bún - C058.08-PTZ",
+   "location": "16 P. Phan Đình Phùng, Phung Ba ...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c056_08",
+   "code": "C056.08",
+   "search": "C056.08",
+   "name": "Quán Thánh - Nguyn Biu - C056.08-PTZ",
+   "location": "6 Nguyn Biu, Phung Ba Đình, Th...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c067_07",
+   "code": "C067.07",
+   "search": "C067.07",
+   "name": "Trân Phú - Lê Trc - C067.07-PTZ",
+   "location": "8 Lê Trc, Phung Ba Đình, Thành p...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c084_08",
+   "code": "C084.08",
+   "search": "C084.08",
+   "name": "Yên Ph - Hàng Than",
+   "location": "",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c070_10",
+   "code": "C070.10",
+   "search": "C070.10",
+   "name": "Đi Cn - Ngc Hà - C070.10-PTZ",
+   "location": "12 Ph Đi Cn, Phưng Ba Đình, Th...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c069_09",
+   "code": "C069.09",
+   "search": "C069.09",
+   "name": "CATP_Chu Văn An - Lê Hồng - Phong - C069.09-OD",
+   "location": "7 P. Chu Văn An, Phưng Ba Đình, T..",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c068_07",
+   "code": "C068.07",
+   "search": "C068.07",
+   "name": "CATP_Chu Văn An - Trän Phú - C068.07-OD",
+   "location": "12 P. Chu Văn An, Phung Ba Đình, ...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c060_05",
+   "code": "C060.05",
+   "search": "C060.05",
+   "name": "CATP_Hoàng Diu - Din Kính - Thiên - C060.05-OD",
+   "location": "18 Hoàng Diu, Phưng Ba Đình, Th...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c051_07",
+   "code": "C051.07",
+   "search": "C051.07",
+   "name": "CATP_Hàng Giy - Hàng Đu - C051.07-OD",
+   "location": "Phưng Ba Đình, Thành ph Hà Ni",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c050_05",
+   "code": "C050.05",
+   "search": "C050.05",
+   "name": "CATP_Hàng Đu - Trân Nht Dut - C050.05-OD",
+   "location": "Yên Ph, Phưng Ba Đình, Thành ph...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c063_07",
+   "code": "C063.07",
+   "search": "C063.07",
+   "name": "CATP_Hùng Vương - Lê Hồng - Phong - C063.07-OD",
+   "location": "Lê Hồng Phong, Phung Ba Đình, Th...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c065_11",
+   "code": "C065.11",
+   "search": "C065.11",
+   "name": "CATP_Hùng Vương - Nguyn Thái - Hoc - C065.11-OD",
+   "location": "139/8 Nguyn Thái Hc, Phưng Ba ...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c066_07",
+   "code": "C066.07",
+   "search": "C066.07",
+   "name": "CATP_Nguyn Thái Hc - Trnh - Hoài Dc - C066.07-OD",
+   "location": "88 Nguyn Thái Hc, Phưng Ba Đìn...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c071_07",
+   "code": "C071.07",
+   "search": "C071.07",
+   "name": "CATP_Nguyn Thái Hc - Tôn Đc - Thăng - C071.07-OD",
+   "location": "94 Bch Mai, Phưng Ba Đình, Thàn..",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c053_07",
+   "code": "C053.07",
+   "search": "C053.07",
+   "name": "CATP_Phan Đình Phùng-Ca Bc - C053.07-OD",
+   "location": "Phan Đình Phùng, Phung Ba Đình, ...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c058_07",
+   "code": "C058.07",
+   "search": "C058.07",
+   "name": "CATP_Quán Thánh - Hàng Bún - C058.07-OD",
+   "location": "Quán Thánh, Phung Ba Đình, Thàn..",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c056_07",
+   "code": "C056.07",
+   "search": "C056.07",
+   "name": "CATP_Quán Thánh - Nguyn Biu - C056.07-OD",
+   "location": "156 P. Quán Thánh, Phung Ba Đình...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c055_07",
+   "code": "C055.07",
+   "search": "C055.07",
+   "name": "CATP_Quán Thánh - Thanh Niên - C055.07-OD",
+   "location": "Phưng Ba Đình, Thành ph Hà Ni",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c062_09",
+   "code": "C062.09",
+   "search": "C062.09",
+   "name": "CATP_Trân Phú - Hoàng Diu - C062.09-OD",
+   "location": "15 Trân Phú, Phung Ba Đình, Thành...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c083_11",
+   "code": "C083.11",
+   "search": "C083.11",
+   "name": "CATP_Yên Ph - Ca Bc - C083.11-OD",
+   "location": "Ngõ 17 Hồng Hà, Phưng Ba Đình, T...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c084_07",
+   "code": "C084.07",
+   "search": "C084.07",
+   "name": "CATP_Yên Ph - Hàng Than - C084.07-OD",
+   "location": "2 Hàng Than, Phưng Ba Đình, Thàn..",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c061_11",
+   "code": "C061.11",
+   "search": "C061.11",
+   "name": "CATP_Din Biên Ph - Hoàng Diu - C061.11-OD",
+   "location": "15 Hoàng Diu, Phưng Ba Đình, Th...",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c070_09",
+   "code": "C070.09",
+   "search": "C070.09",
+   "name": "CATP_Đi Cn - Ngc Hà - C070.09-OD",
+   "location": "179B Lê Hồng Phong, Phưng Ba Đ..",
+   "ward": "Phưng Ba Đình"
+  },
+  {
+   "id": "cam_c139_14",
+   "code": "C139.14",
+   "search": "C139.14",
+   "name": "Bch Mai - Di La - C139.14-PTZ",
+   "location": "550 Bch Mai, Phưng Bch Mai, Th...",
+   "ward": "Phung Bch Mai"
+  },
+  {
+   "id": "cam_c098_10",
+   "code": "C098.10",
+   "search": "C098.10",
+   "name": "Di C Vit - Hoa Lư",
+   "location": "",
+   "ward": "Phung Bch Mai"
+  },
+  {
+   "id": "cam_c105_13",
+   "code": "C105.13",
+   "search": "C105.13",
+   "name": "CATP_Gii Phóng - Trưng Chinh - C105.13-OD",
+   "location": "50 Trưng Chinh, Phung Bch Mai,...",
+   "ward": "Phung Bch Mai"
+  },
+  {
+   "id": "cam_c105_14",
+   "code": "C105.14",
+   "search": "C105.14",
+   "name": "CATP_Gii Phóng - Trung Chinh - C105.14-OD",
+   "location": "131 Ph Vng, Phưng Bch Mai, Th...",
+   "ward": "Phung Bch Mai"
+  },
+  {
+   "id": "cam_c095_11",
+   "code": "C095.11",
+   "search": "C095.11",
+   "name": "CATP_Trân Khát Chân - Võ Th Sáu - C095.11-OD",
+   "location": "385 Trân Khát Chân, Phưng Bch ...",
+   "ward": "Phung Bch Mai"
+  },
+  {
+   "id": "cam_c146_13",
+   "code": "C146.13",
+   "search": "C146.13",
+   "name": "CATP_Nguyn Văn Cù - Nguyn - Son - C146.13-OD",
+   "location": "413 Nguyn Văn Cù, Phưng Bồ Đ, .",
+   "ward": "Phưng Bồ Đ"
+  },
+  {
+   "id": "cam_c147_07",
+   "code": "C147.07",
+   "search": "C147.07",
+   "name": "CATP_Nguyn Văn C - Ngc Lâm - C147.07-OD",
+   "location": "572 Nguyn Văn Cù, Phưng B Đ,..",
+   "ward": "Phưng Bồ Đ"
+  },
+  {
+   "id": "cam_c167_10",
+   "code": "C167.10",
+   "search": "C167.10",
+   "name": "Cu Giy - Trn Quý Kiên - C167.10-PTZ",
+   "location": "370 Cu Giy, Phưng Cu Giy, Th...",
+   "ward": "Phưng Cu Giy"
+  },
+  {
+   "id": "cam_c078_14",
+   "code": "C078.14",
+   "search": "C078.14",
+   "name": "Nguyn Văn Huyên - Nguyn - Khánh Toàn - C078.14-PTZ",
+   "location": "Nguyn Văn Huyên, Phưng Cu Gi.",
+   "ward": "Phưng Cu Giãy"
+  },
+  {
+   "id": "cam_c165_08",
+   "code": "C165.08",
+   "search": "C165.08",
+   "name": "Trän Đăng Ninh - Nguyn Phong - Săc - C165.08-PTZ",
+   "location": "107 Nguyn Phong Sc, Phưng Câu..",
+   "ward": "Phưng Cu Giãy"
+  },
+  {
+   "id": "cam_c078_13",
+   "code": "C078.13",
+   "search": "C078.13",
+   "name": "CATP_Nguyn Văn Huyên - Nguyn - Khánh Toàn - C078.13-OD",
+   "location": "Nguyn Văn Huyên, Phưng Cu Gi..",
+   "ward": "Phưng Cu Giãy"
+  },
+  {
+   "id": "cam_c107_05",
+   "code": "C107.05",
+   "search": "C107.05",
+   "name": "Gii Phóng-B.Xe Phía Nam - C107.05-OD",
+   "location": "68 Cu Giy, Phưng Cu Giy, Thà...",
+   "ward": "Phưng Cu Giãy"
+  },
+  {
+   "id": "cam_c121_10",
+   "code": "C121.10",
+   "search": "C121.10",
+   "name": "Láng H-Thái Hà - C121.10-OD",
+   "location": "125 Nguyn Phong Sc, Phưng C...",
+   "ward": "Phưng Cu Giãy"
+  },
+  {
+   "id": "cam_c124_09",
+   "code": "C124.09",
+   "search": "C124.09",
+   "name": "Lê Văn Lương-Hoàng Đo Thúy - C124.09-OD",
+   "location": "374 Cu Giy, Phưng Cu Giy, Th...",
+   "ward": "Phưng Cu Giãy"
+  },
+  {
+   "id": "cam_c008_08",
+   "code": "C008.08",
+   "search": "C008.08",
+   "name": "Hai Bà Trung - Bà Triu",
+   "location": "",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c033_08",
+   "code": "C033.08",
+   "search": "C033.08",
+   "name": "Hàng Bài - Hàm Long",
+   "location": "",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c102_01",
+   "code": "C102.01",
+   "search": "C102.01",
+   "name": "Lê Dun - Lý Thưng Kit - C102.01-.PTZ",
+   "location": "Lý Thưng Kit, Phưng Ca Nam, T...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c016_12",
+   "code": "C016.12",
+   "search": "C016.12",
+   "name": "Lý Thưng Kit - Dã Tưng - C016.12-PTZ",
+   "location": "63 Lý Thưng Kit, Phưng Ca Na...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c035_10",
+   "code": "C035.10",
+   "search": "C035.10",
+   "name": "Lý Thưng Kit - Hàng Bài - C035.10-PTZ",
+   "location": "Phưng Ca Nam, Thành ph Hà Ni",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c044_10",
+   "code": "C044.10",
+   "search": "C044.10",
+   "name": "Lý Thưng Kit - Phan Chu Trinh - C044.10-PTZ",
+   "location": "17 P. Lý Thưng Kit, Phưng Ca N...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c017_10",
+   "code": "C017.10",
+   "search": "C017.10",
+   "name": "Lý Thung Kit - Quang Trung - C017.10-PTZ",
+   "location": "P. Lý Thưng Kit, Phưng Ca Nam...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c020_10",
+   "code": "C020.10",
+   "search": "C020.10",
+   "name": "Nguyn Du - Quang Trung - C020.10-PTZ",
+   "location": "Nguyn Du, Phưng Ca Nam, Thàn..",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c040_08",
+   "code": "C040.08",
+   "search": "C040.08",
+   "name": "Ngô Quyên - Hàm Long",
+   "location": "",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c091_10",
+   "code": "C091.10",
+   "search": "C091.10",
+   "name": "Trân Hung Đo - Phan Huy Chú - C091.10-PTZ",
+   "location": "P. Phan Huy Chú, Phưng Ca Nam,..",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c038_08",
+   "code": "C038.08",
+   "search": "C038.08",
+   "name": "Lý Thưng Kit - Ngô Quyn - C038.08-PTZ",
+   "location": "Lý Thưng Kit, Phưng Ca Nam, T...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c023_07",
+   "code": "C023.07",
+   "search": "C023.07",
+   "name": "CATP_Bà Triu - Nguyn Du - C023.07-OD",
+   "location": "98a P. Bà Triu, Phưng Ca Nam, T...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c008_07",
+   "code": "C008.07",
+   "search": "C008.07",
+   "name": "CATP_Hai Bà Trung - Bà Triu - C008.07-OD",
+   "location": "27 P. Hai Bà Trưng, Phưng Ca Na...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c009_07",
+   "code": "C009.07",
+   "search": "C009.07",
+   "name": "CATP_Hai Bà Trung - Hàng Bài - C009.07-OD",
+   "location": "Hai Bà Trưng, Phưng Ca Nam, Th...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c005_09",
+   "code": "C005.09",
+   "search": "C005.09",
+   "name": "CATP_Hai Bà Trung - Phan Bi - Châu - C005.09-OD",
+   "location": "Phưng Ca Nam, Thành ph Hà Ni",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c011_09",
+   "code": "C011.09",
+   "search": "C011.09",
+   "name": "CATP_Hai Bà Trung - Phan Chu - Trinh - C011.09-OD",
+   "location": "ngõ 51, 5 Phan Chu Trinh, Phưng C...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c006_09",
+   "code": "C006.09",
+   "search": "C006.09",
+   "name": "CATP_Hai Bà Trung - Quán S - C006.09-OD",
+   "location": "Quán S, Phưng Ca Nam, Thành ...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c012_09",
+   "code": "C012.09",
+   "search": "C012.09",
+   "name": "CATP_Hai Bà Trung - Đng Thái - Thân - C012.09-OD",
+   "location": "Hai Bà Trurng Phung Cra Nam Th",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c054_07",
+   "code": "C054.07",
+   "search": "C054.07",
+   "name": "CATP_Hoàng Diu - Phan Đình - Phùng - C054.07-OD",
+   "location": "Ngô Quyn, Phung Ca Nam, Thàn...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c033_07",
+   "code": "C033.07",
+   "search": "C033.07",
+   "name": "CATP_Hàng Bài - Hàm Long - C033.07-OD",
+   "location": "1A Ph Hu, Phưng Ca Nam, Thàn..",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c021_09",
+   "code": "C021.09",
+   "search": "C021.09",
+   "name": "CATP_Lý Thưng Kit - Bà Triu - C021.09-OD",
+   "location": "Lý Thưng Kit, Phưng Ca Nam, T...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c035_09",
+   "code": "C035.09",
+   "search": "C035.09",
+   "name": "CATP_Lý Thưng Kit - Hàng Bài - C035.09-OD",
+   "location": "30A P. Lý Thưng Kit, Phưng Ca ..",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c038_07",
+   "code": "C038.07",
+   "search": "C038.07",
+   "name": "CATP_Lý Thung Kit - Ngô Quyn - C038.07-OD",
+   "location": "25 Lý Thưng Kit, Phưng Ca Na...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c014_09",
+   "code": "C014.09",
+   "search": "C014.09",
+   "name": "CATP_Lý Thưng Kit - Phan Bi - Châu - C014.09-OD",
+   "location": "P. Phan Bi Châu, Phưng Ca Nam...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c044_09",
+   "code": "C044.09",
+   "search": "C044.09",
+   "name": "CATP_Lý Thưng Kit - Phan Chu - Trinh - C044.09-OD",
+   "location": "10B P. Lý Thưng Kit, Phưng Ca ...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c020_09",
+   "code": "C020.09",
+   "search": "C020.09",
+   "name": "CATP_Nguyn Du - Quang Trung - C020.09-OD",
+   "location": "Nguyn Du, Phưng Ca Nam, Thàn...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c040_07",
+   "code": "C040.07",
+   "search": "C040.07",
+   "name": "CATP_Ngô Quyên - Hàm Long - C040.07-OD",
+   "location": "Hàm Long, Phưng Ca Nam, Thành...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c041_07",
+   "code": "C041.07",
+   "search": "C041.07",
+   "name": "CATP_Ngô Thì Nhm - Lê Văn Hưu - C041.07-OD",
+   "location": "76 Lê Văn Hưu, Phưng Ca Nam, T...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c018_07",
+   "code": "C018.07",
+   "search": "C018.07",
+   "name": "CATP_Quang Trung - Th Nhum - C018.07-OD",
+   "location": "57 Quang Trung, Phưng Ca Nam, ...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c013_07",
+   "code": "C013.07",
+   "search": "C013.07",
+   "name": "CATP_Quán S - Th Nhum - C013.07-OD",
+   "location": "Th Nhum, Phưng Ca Nam, Thà...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c003_07",
+   "code": "C003.07",
+   "search": "C003.07",
+   "name": "CATP_Tràng Thi - Ph Doãn - C003.07-OD",
+   "location": "Phưng Ca Nam, Thành ph Hà Ni",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c002_05",
+   "code": "C002.05",
+   "search": "C002.05",
+   "name": "CATP_Tràng Thi - Quang Trung - C002.05-OD",
+   "location": "Phưng Ca Nam, Thành ph Hà Ni",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c037_07",
+   "code": "C037.07",
+   "search": "C037.07",
+   "name": "CATP_Tràng Tiên - Ngô Quyên - C037.07-OD",
+   "location": "33 Tràng Tin, Phưng Ca Nam, T...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c022_11",
+   "code": "C022.11",
+   "search": "C022.11",
+   "name": "CATP_Trân Hung Đo - Bà Triu - C022.11-OD",
+   "location": "49A P. Bà Triu, Phưng Ca Nam, ...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c034_09",
+   "code": "C034.09",
+   "search": "C034.09",
+   "name": "CATP_Trân Hung Đo - Hàng Bài - C034.09-OD",
+   "location": "Ph Hu, Phưng Ca Nam, Thành ...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c039_07",
+   "code": "C039.07",
+   "search": "C039.07",
+   "name": "CATP_Trân Hung Do - Ngô Quyn - C039.07-OD",
+   "location": "Ngô Quyn, Phưng Ca Nam, Thàn...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c045_09",
+   "code": "C045.09",
+   "search": "C045.09",
+   "name": "CATP_Trân Hung Đo - Phan Chu - Trinh - C045.09-OD",
+   "location": "23 Trn Hưng Đo, Phưng Ca Na...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c019_09",
+   "code": "C019.09",
+   "search": "C019.09",
+   "name": "CATP_Trân Hung Đo - Quang - Trung - C019.09-OD",
+   "location": "339 P. Quang Trung, Phưng Ca N...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c088_05",
+   "code": "C088.05",
+   "search": "C088.05",
+   "name": "CATP_Trân Khánh Du-Cu Đt - C088.05-OD",
+   "location": "1A Đ. Trn Quang Khi, Phưng Ca ...",
+   "ward": "Phưng Ca Nam"
+  },
+  {
+   "id": "cam_c184_15",
+   "code": "C184.15",
+   "search": "C184.15",
+   "name": "Lê Văn Lương - Khut Duy Tin - C184.15-PTZ",
+   "location": "Lê Văn Lương, Phuưng Đi M, Thàn...",
+   "ward": "Phưng Đi M"
+  },
+  {
+   "id": "cam_c128_08",
+   "code": "C128.08",
+   "search": "C128.08",
+   "name": "BV Đng Đa-Nguyn Lương Bng - C128.08-PTZ",
+   "location": "212 Nguyn Lương Bng, Phưng Đ...",
+   "ward": "Phưng Đng Đa"
+  },
+  {
+   "id": "cam_c156_08",
+   "code": "C156.08",
+   "search": "C156.08",
+   "name": "Láng - Yên Lãng - C156.08-PTZ",
+   "location": "398 Láng, Phưng Đng Đa, Thành ..",
+   "ward": "Phưng Đng Đa"
+  },
+  {
+   "id": "cam_c129_08",
+   "code": "C129.08",
+   "search": "C129.08",
+   "name": "Tây Son - Hồ Đăc Di - C129.08-PTZ",
+   "location": "S 12 Tây sơn, Phưng Đng Đa, Th.",
+   "ward": "Phưng Đng Đa"
+  },
+  {
+   "id": "cam_c130_08",
+   "code": "C130.08",
+   "search": "C130.08",
+   "name": "Tây Sơn - Thái Thnh",
+   "location": "",
+   "ward": "Phưng Đng Đa"
+  },
+  {
+   "id": "cam_c128_07",
+   "code": "C128.07",
+   "search": "C128.07",
+   "name": "CATP_BV Dng Da-Nguyn Lương - Băng - C128.07-OD",
+   "location": "Ph Nguyn Lương Bng, Phưng Đ...",
+   "ward": "Phưng Đng Đa"
+  },
+  {
+   "id": "cam_c129_07",
+   "code": "C129.07",
+   "search": "C129.07",
+   "name": "CATP_Tây Sơn - Hồ Dc Di - C129.07-OD",
+   "location": "Phưng Đng Đa, Thành ph Hà Ni",
+   "ward": "Phưng Đng Đa"
+  },
+  {
+   "id": "cam_c126_07",
+   "code": "C126.07",
+   "search": "C126.07",
+   "name": "CATP_ Ch Da-Hoàng Cu - C126.07-OD",
+   "location": "78 P. Hoàng Cu, Phung Đng Đa, ...",
+   "ward": "Phưng Đng Đa"
+  },
+  {
+   "id": "cam_c113_07",
+   "code": "C113.07",
+   "search": "C113.07",
+   "name": "Nguyn Chí Thanh-Chùa Láng - C113.07-OD",
+   "location": "358 Láng, Phưng Đng Đa, Thành ...",
+   "ward": "Phưng Đng Đa"
+  },
+  {
+   "id": "cam_c192_12",
+   "code": "C192.12",
+   "search": "C192.12",
+   "name": "P.V.Dồng - Bn Xe Nam Thăng - Long - C192.12-PTZ",
+   "location": "Phm Văn Đồng, Phung Đông Ngc...",
+   "ward": "Phưng Đông Ngc"
+  },
+  {
+   "id": "cam_c192_11",
+   "code": "C192.11",
+   "search": "C192.11",
+   "name": "CATP_P.V.Dồng - Bn Xe Nam - Thăng Long - C192.11-OD",
+   "location": "Phm Văn Đồng, Phung Đông Ngc...",
+   "ward": "Phưng Đông Ngc"
+  },
+  {
+   "id": "cam_c193_13",
+   "code": "C193.13",
+   "search": "C193.13",
+   "name": "CATP_Phm Văn Đồng - Xuân Đinh - C193.13-OD",
+   "location": "3QGP+H7H, Phung Dông Ngc, Th.",
+   "ward": "Phưng Đông Ngc"
+  },
+  {
+   "id": "cam_c136_10",
+   "code": "C136.10",
+   "search": "C136.10",
+   "name": "Hunh Thúc Kháng - Nguyên Hồng - C136.10-PTZ",
+   "location": "P. Hunh Thúc Kháng, Phưng Gin...",
+   "ward": "Phưng Ging Võ"
+  },
+  {
+   "id": "cam_c152_16",
+   "code": "C152.16",
+   "search": "C152.16",
+   "name": "Nguyn Khánh Toàn - Quan Hoa - C152.16-PTZ",
+   "location": "168 Bưi, Phưng Ging Võ, Thành ...",
+   "ward": "Phưng Ging Võ"
+  },
+  {
+   "id": "cam_c073_10",
+   "code": "C073.10",
+   "search": "C073.10",
+   "name": "Núi Trúc - Kim Mã - C073.10-PTZ",
+   "location": "20 P. Núi Trúc, Phưng Ging Võ, Th...",
+   "ward": "Phưng Ging Võ"
+  },
+  {
+   "id": "cam_c152_08",
+   "code": "C152.08",
+   "search": "C152.08",
+   "name": "Dào Tn - Bui - C152.08-PTZ",
+   "location": "168 Bưi, Phưng Ging Võ, Thành ..",
+   "ward": "Phưng Ging Võ"
+  },
+  {
+   "id": "cam_c136_09",
+   "code": "C136.09",
+   "search": "C136.09",
+   "name": "CATP_Hunh Thúc Kháng - Nguyên - Hông - C136.09-OD",
+   "location": "S 45 Nguyên Hồng, Phưng Ging ..",
+   "ward": "Phưng Ging Võ"
+  },
+  {
+   "id": "cam_c111_07",
+   "code": "C111.07",
+   "search": "C111.07",
+   "name": "CATP_Liu Giai-Kim Mã",
+   "location": "",
+   "ward": "Phưng Ging Võ"
+  },
+  {
+   "id": "cam_c110_09",
+   "code": "C110.09",
+   "search": "C110.09",
+   "name": "CATP_Phan K Bính - Liu Giai - C110.09-OD",
+   "location": "Làng Liu Giai Cng V, T 4, Cm 1...",
+   "ward": "Phưng Ging Võ"
+  },
+  {
+   "id": "cam_c032_07",
+   "code": "C032.07",
+   "search": "C032.07",
+   "name": "CATP_Ph Hu - Nguyn Du - C032.07-OD",
+   "location": "4 P. Đào Tn, Phưng Ging Võ, Thà...",
+   "ward": "Phưng Ging Võ"
+  },
+  {
+   "id": "cam_c076_13",
+   "code": "C076.13",
+   "search": "C076.13",
+   "name": "CATP_Dào Tãn - Liu Giai - C076.13-OD",
+   "location": "29 P. Liu Giai, Phưng Ging Võ, T...",
+   "ward": "Phưng Ging Võ"
+  },
+  {
+   "id": "cam_c175_12",
+   "code": "C175.12",
+   "search": "C175.12",
+   "name": "Trân Phú - Nguyn Văn Lc - C175.12-PTZ",
+   "location": "22 Trn Phú, Phưng Hà Đông, Thàn...",
+   "ward": "Phưng Hà Đông"
+  },
+  {
+   "id": "cam_c023_08",
+   "code": "C023.08",
+   "search": "C023.08",
+   "name": "Bà Triu - Nguyn Du",
+   "location": "",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c047_10",
+   "code": "C047.10",
+   "search": "C047.10",
+   "name": "Lò Dúc - Hòa Mã - C047.10-PTZ",
+   "location": "Hoà Mã, Phưng Hai Bà Trưng, Thàn...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c048_10",
+   "code": "C048.10",
+   "search": "C048.10",
+   "name": "Lò Đúc - Nguyn Công Tr - C048.10-PTZ",
+   "location": "Phưng Hai Bà Trưng, Thành ph Hà...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c049_07",
+   "code": "C049.07",
+   "search": "C049.07",
+   "name": "Lò Dúc - Yec Xanh - C049.07-PTZ",
+   "location": "376 Khương Đình, Phưng Hai Bà Tr...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c092_06",
+   "code": "C092.06",
+   "search": "C092.06",
+   "name": "Lương Yên - Nguyn Khoái - C092.06-PTZ",
+   "location": "7 Lê Quý Đôn, Phưng Hai Bà Trung,...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c043_08",
+   "code": "C043.08",
+   "search": "C043.08",
+   "name": "Ngô Thì Nhm - Hòa Mã - C043.08-PTZ",
+   "location": "67 Ngô Thì Nhm, Phưng Hai Bà Tr...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c042_08",
+   "code": "C042.08",
+   "search": "C042.08",
+   "name": "Ngô Thì Nhm - Trân Xuân Son - C042.08-PTZ",
+   "location": "Ngô Thì Nhm, Phưng Hai Bà Trưn...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c095_12",
+   "code": "C095.12",
+   "search": "C095.12",
+   "name": "Trân Khát Chân - Võ Th Sáu - C095.12-PTZ",
+   "location": "434 Trân Khát Chân, Phưng Hai Bà..",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c104_08",
+   "code": "C104.08",
+   "search": "C104.08",
+   "name": "Trân Nhân Tông - Lê Dun - C104.08-PTZ",
+   "location": "184 Lê Dun, Phưng Hai Bà Trung, ...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c096_11",
+   "code": "C096.11",
+   "search": "C096.11",
+   "name": "Đi C Vit - Trân Khát Chân - C096.11-PTZ",
+   "location": "2V52+FGW, Phưng Hai Bà Trung, T...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c028_07",
+   "code": "C028.07",
+   "search": "C028.07",
+   "name": "CATP_Bà Triu - Lê Di Hành - C028.07-OD",
+   "location": "27 P. Lê Đi Hành, Phưng Hai Bà Tr...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c024_07",
+   "code": "C024.07",
+   "search": "C024.07",
+   "name": "CATP_Bà Triu - Trân Nhân Tông - C024.07-OD",
+   "location": "55 Trn Nhân Tông, Phưng Hai Bà ...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c025_07",
+   "code": "C025.07",
+   "search": "C025.07",
+   "name": "CATP_Bà Triu - Tu Tĩnh - C025.07-OD",
+   "location": "Phưng Hai Bà Trưng, Thành ph Hà...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c026_07",
+   "code": "C026.07",
+   "search": "C026.07",
+   "name": "CATP_Bà Triu - Tô Hin Thành - C026.07-OD",
+   "location": "82 Tô Hin Thành, Phưng Hai Bà Tr...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c027_05",
+   "code": "C027.05",
+   "search": "C027.05",
+   "name": "CATP_Bà Triu - Doàn Trân Nghip - C027.05-OD",
+   "location": "Phưng Hai Bà Trung, Thành ph Hà...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c047_09",
+   "code": "C047.09",
+   "search": "C047.09",
+   "name": "CATP_Lò Dúc - Hòa Mã",
+   "location": "",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c048_09",
+   "code": "C048.09",
+   "search": "C048.09",
+   "name": "CATP_Lò Đúc - Nguyn Công Tr - C048.09-OD",
+   "location": "Sô 3 Ph Nguyn Công Tr, Phưng...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c046_11",
+   "code": "C046.11",
+   "search": "C046.11",
+   "name": "CATP_Lò Đúc - Phan Chu Trinh - C046.11-OD",
+   "location": "Lò Đúc, Phưng Hai Bà Trung, Thàn...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c049_06",
+   "code": "C049.06",
+   "search": "C049.06",
+   "name": "CATP_Lò Dúc - Yec Xanh - C049.06-OD",
+   "location": "142 Lò Đúc, Phưng Hai Bà Trung, T...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c043_07",
+   "code": "C043.07",
+   "search": "C043.07",
+   "name": "CATP_Ngô Thì Nhm - Hòa Mã - C043.07-OD",
+   "location": "Hoà Mã, Phưng Hai Bà Trưng, Thàn...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c042_07",
+   "code": "C042.07",
+   "search": "C042.07",
+   "name": "CATP_Ngô Thì Nhm - Trân Xuân - Son - C042.07-OD",
+   "location": "49 Trân Xuân Son, Phưng Hai Bà ..",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c031_07",
+   "code": "C031.07",
+   "search": "C031.07",
+   "name": "CATP_Ph Hu - Trân Xuân Son - C031.07-OD",
+   "location": "59 Ph Hu, Phưng Hai Bà Trưng, ….",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c030_07",
+   "code": "C030.07",
+   "search": "C030.07",
+   "name": "CATP_Ph Hu - Tu Tnh - C030.07-OD",
+   "location": "Tu Tīnh, Phưng Hai Bà Trung, Thà...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c029_07",
+   "code": "C029.07",
+   "search": "C029.07",
+   "name": "CATP_Ph Hu - Tô Hin Thành - C029.07-OD",
+   "location": "276 Ph Hu, Phưng Hai Bà Trưng, .….",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c090_11",
+   "code": "C090.11",
+   "search": "C090.11",
+   "name": "CATP_Trn Hung Đo - Lê Thánh - Tông - C090.11-OD",
+   "location": "Trn Thánh Tông, Phưng Hai Bà Tr...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c104_07",
+   "code": "C104.07",
+   "search": "C104.07",
+   "name": "CATP_Trn Nhân Tông - Lê Dun - C104.07-OD",
+   "location": "O",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c098_09",
+   "code": "C098.09",
+   "search": "C098.09",
+   "name": "CATP_Di C Vit - Hoa Lư - C098.09-OD",
+   "location": "38A Đi C Vit, Phưng Hai Bà Trư...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c097_09",
+   "code": "C097.09",
+   "search": "C097.09",
+   "name": "CATP_Đi Cồ Vit - Nguyn Đình - Chiu - C097.09-OD",
+   "location": "120 Đi C Vit, Phưng Hai Bà Trưn...",
+   "ward": "Phưng Hai Bà Trưng"
+  },
+  {
+   "id": "cam_c052_05",
+   "code": "C052.05",
+   "search": "C052.05",
+   "name": "CATP_Phan Đình Phùng - Hàng Cót - C052.05-OD",
+   "location": "1 Hàng Cót, Phưng Hoàn Kim, Thà...",
+   "ward": "Phưng Hoàn Kim"
+  },
+  {
+   "id": "cam_c004_07",
+   "code": "C004.07",
+   "search": "C004.07",
+   "name": "CATP_Tràng Thi - Quán S - C004.07-OD",
+   "location": "Quán S, Phưng Hoàn Kim, Thành...",
+   "ward": "Phưng Hoàn Kim"
+  },
+  {
+   "id": "cam_c087_05",
+   "code": "C087.05",
+   "search": "C087.05",
+   "name": "CATP_Tràng Tiên - Trän Quang - Khåi - C087.05-OD",
+   "location": "Phưng Hoàn Kim, Thành ph Hà ..",
+   "ward": "Phưng Hoàn Kim"
+  },
+  {
+   "id": "cam_c186_14",
+   "code": "C186.14",
+   "search": "C186.14",
+   "name": "Nghiêm Xuân Yêm - Cu Du - C186.14-PTZ",
+   "location": "Phưng Hoàng Lit, Thành ph Hà ...",
+   "ward": "Phưng Hoàng Lit"
+  },
+  {
+   "id": "cam_c187_15",
+   "code": "C187.15",
+   "search": "C187.15",
+   "name": "Nguyn Hu Th - Nghiêm Xuân - Yêm - C187.15-.PTZ",
+   "location": "M3 TT6 KDT Mi Bc Linh Đàm, Phư..",
+   "ward": "Phưng Hoàng Lit"
+  },
+  {
+   "id": "cam_c188_07",
+   "code": "C188.07",
+   "search": "C188.07",
+   "name": "CATP_Vành Dai 3 - Tr T62 Hoàng - Lit - C188.07-OD",
+   "location": "15 BT4, Bán Đo, P. Linh Đàm, Phư...",
+   "ward": "Phưng Hoàng Lit"
+  },
+  {
+   "id": "cam_c108_10",
+   "code": "C108.10",
+   "search": "C108.10",
+   "name": "Gii Phóng-Trương Đnh",
+   "location": "",
+   "ward": "Phưng Hoàng Mai"
+  },
+  {
+   "id": "cam_c108_09",
+   "code": "C108.09",
+   "search": "C108.09",
+   "name": "CATP_Gii Phóng-Trương Đnh - C108.09-OD",
+   "location": "1/178 Gii Phóng, Phưng Hoàng Ma..",
+   "ward": "Phưng Hoàng Mai"
+  },
+  {
+   "id": "cam_c190_09",
+   "code": "C190.09",
+   "search": "C190.09",
+   "name": "CATP_Tam Chinh - Vành Đai 3 - C190.09-OD",
+   "location": "Phưng Hoàng Mai, Thành ph Hà Ni",
+   "ward": "Phưng Hoàng Mai"
+  },
+  {
+   "id": "cam_c085_08",
+   "code": "C085.08",
+   "search": "C085.08",
+   "name": "Hàm T Quan - Trn Quang Khi - C085.08-PTZ",
+   "location": "687 Hồng Hà., Phung Hồng Hà, Th...",
+   "ward": "Phưng Hồng Hà"
+  },
+  {
+   "id": "cam_c086_08",
+   "code": "C086.08",
+   "search": "C086.08",
+   "name": "Trân Quang Khi - Chương Dương - D - C086.08-PTZ",
+   "location": "1 Trn Quang Khi, Phưng Hồng Hà...",
+   "ward": "Phưng Hồng Hà"
+  },
+  {
+   "id": "cam_c081_08",
+   "code": "C081.08",
+   "search": "C081.08",
+   "name": "Âu Cσ - T Liên - C081.08-PTZ",
+   "location": "Phưng Hồng Hà, Thành ph Hà Ni",
+   "ward": "Phưng Hồng Hà"
+  },
+  {
+   "id": "cam_c085_07",
+   "code": "C085.07",
+   "search": "C085.07",
+   "name": "CATP_Hàm T Quan - Trn Quang - Khåi - C085.07-OD",
+   "location": "687 Hồng Hà., Phung Hồng Hà, Th...",
+   "ward": "Phưng Hồng Hà"
+  },
+  {
+   "id": "cam_c092_05",
+   "code": "C092.05",
+   "search": "C092.05",
+   "name": "CATP_Lương Yên - Nguyn Khoái - C092.05-OD",
+   "location": "Phưng Hồng Hà, Thành ph Hà Ni",
+   "ward": "Phưng Hồng Hà"
+  },
+  {
+   "id": "cam_c093_09",
+   "code": "C093.09",
+   "search": "C093.09",
+   "name": "CATP_Nguyn Khoái - Lãng Yên - C093.09-OD",
+   "location": "127 Nguyn Khoái, Phưng Hồng Hà.",
+   "ward": "Phưng Hồng Hà"
+  },
+  {
+   "id": "cam_c086_07",
+   "code": "C086.07",
+   "search": "C086.07",
+   "name": "CATP_Trân Quang Khi-Chương - Duơng Đ - C086.07-OD",
+   "location": "1 Trn Quang Khi, Phưng Hồng Hà...",
+   "ward": "Phưng Hồng Hà"
+  },
+  {
+   "id": "cam_c115_09",
+   "code": "C115.09",
+   "search": "C115.09",
+   "name": "Nguyn Khang-Trân Duy Hưng - C115.09-OD",
+   "location": "6 Âu Cơ, Phưng Hồng Hà, Thành p...",
+   "ward": "Phưng Hồng Hà"
+  },
+  {
+   "id": "cam_c114_09",
+   "code": "C114.09",
+   "search": "C114.09",
+   "name": "Nguyn Chí Thanh-Hunh Thúc - Kháng - C114.09-OD",
+   "location": "Nguyn Trãi, Phưng Khương Đình, ...",
+   "ward": "Phưng Khương Đình"
+  },
+  {
+   "id": "cam_c133_06",
+   "code": "C133.06",
+   "search": "C133.06",
+   "name": "Chùa Bc - HV Ngân Hàng - C133.06-PTZ",
+   "location": "1A Chùa Bc, Phưng Kim Liên, Thà...",
+   "ward": "Phưng Kim Liên"
+  },
+  {
+   "id": "cam_c132_10",
+   "code": "C132.10",
+   "search": "C132.10",
+   "name": "Chùa Bc - Tôn Tht Tùng - C132.10-PTZ",
+   "location": "2 Chùa Bc, Phưng Kim Liên, Thàn..",
+   "ward": "Phưng Kim Liên"
+  },
+  {
+   "id": "cam_c105_15",
+   "code": "C105.15",
+   "search": "C105.15",
+   "name": "Gii Phóng - Trưng Chinh - C105.15-.PTZ",
+   "location": "Gii Phóng, Phung Kim Liên, Thành...",
+   "ward": "Phưng Kim Liên"
+  },
+  {
+   "id": "cam_c137_15",
+   "code": "C137.15",
+   "search": "C137.15",
+   "name": "Trưng Chinh - Tôn Tht Tùng - C137.15-PTZ",
+   "location": "110 Tôn Tht Tùng, Phưng Kim Liên...",
+   "ward": "Phưng Kim Liên"
+  },
+  {
+   "id": "cam_c133_05",
+   "code": "C133.05",
+   "search": "C133.05",
+   "name": "CATP_Chùa Bc - HV Ngân Hàng - C133.05-OD",
+   "location": "97 P. Chùa Bc, Phưng Kim Liên, T...",
+   "ward": "Phưng Kim Liên"
+  },
+  {
+   "id": "cam_c132_09",
+   "code": "C132.09",
+   "search": "C132.09",
+   "name": "CATP_Chùa Bc - Tôn Tht Tùng - C132.09-OD",
+   "location": "Phm Ngc Thch, Phưng Kim Liên...",
+   "ward": "Phưng Kim Liên"
+  },
+  {
+   "id": "cam_c134_09",
+   "code": "C134.09",
+   "search": "C134.09",
+   "name": "CATP_Thái Hà-Chùa Bc - C134.09-OD",
+   "location": "191 P. Chùa Bc, Phưng Kim Liên, ...",
+   "ward": "Phưng Kim Liên"
+  },
+  {
+   "id": "cam_c137_14",
+   "code": "C137.14",
+   "search": "C137.14",
+   "name": "CATP_Trung Chinh - Tôn Tht - Tùng - C137.14-OD",
+   "location": "108 P. Tôn Tht Tùng, Phưng Kim L...",
+   "ward": "Phưng Kim Liên"
+  },
+  {
+   "id": "cam_c130_07",
+   "code": "C130.07",
+   "search": "C130.07",
+   "name": "CATP_Tây Sơn - Thái Thnh - C130.07-OD",
+   "location": "Tây Sơn, Phưng Kim Liên, Thành p...",
+   "ward": "Phưng Kim Liên"
+  },
+  {
+   "id": "cam_c154_11",
+   "code": "C154.11",
+   "search": "C154.11",
+   "name": "Láng - Cãu 361 - C154.11-PTZ",
+   "location": "Phưng Láng, Thành ph Hà Ni",
+   "ward": "Phưng Láng"
+  },
+  {
+   "id": "cam_c123_10",
+   "code": "C123.10",
+   "search": "C123.10",
+   "name": "Láng Hą - Dung Láng",
+   "location": "",
+   "ward": "Phưng Láng"
+  },
+  {
+   "id": "cam_c109_09",
+   "code": "C109.09",
+   "search": "C109.09",
+   "name": "Liu Giai-Di Cãn - C109.09-OD",
+   "location": "Phưng Láng, Thành ph Hà Ni",
+   "ward": "Phưng Láng"
+  },
+  {
+   "id": "cam_c191_15",
+   "code": "C191.15",
+   "search": "C191.15",
+   "name": "Lĩnh Nam - Vành Đai 3",
+   "location": "",
+   "ward": "Phung Lĩnh Nam"
+  },
+  {
+   "id": "cam_c041_08",
+   "code": "C041.08",
+   "search": "C041.08",
+   "name": "Ngô Thì Nhm - Lê Văn Hưu - C041.08-PTZ",
+   "location": "Phung Long Biên, Thành ph Hà Ni",
+   "ward": "Phưng Long Biên"
+  },
+  {
+   "id": "cam_c143_10",
+   "code": "C143.10",
+   "search": "C143.10",
+   "name": "Thch Bàn - C Linh",
+   "location": "",
+   "ward": "Phưng Long Biên"
+  },
+  {
+   "id": "cam_c145_12",
+   "code": "C145.12",
+   "search": "C145.12",
+   "name": "Dàm Quang Trung - Sân Golf Long - Biên - C145.12-PTZ",
+   "location": "59 Dàm Quang Trung, Phung Long",
+   "ward": "Phưng Long Biên"
+  },
+  {
+   "id": "cam_c144_09",
+   "code": "C144.09",
+   "search": "C144.09",
+   "name": "CATP_C Linh - THPT Thch Bàn - C144.09-OD",
+   "location": "2W87+X6C, Phung Long Biên, Thà...",
+   "ward": "Phưng Long Biên"
+  },
+  {
+   "id": "cam_c143_09",
+   "code": "C143.09",
+   "search": "C143.09",
+   "name": "CATP_Thąch Bàn-C Linh - C143.09-OD",
+   "location": "191 Ng. 191 Thch Bàn, Phưng Lon...",
+   "ward": "Phưng Long Biên"
+  },
+  {
+   "id": "cam_c145_11",
+   "code": "C145.11",
+   "search": "C145.11",
+   "name": "CATP_Đàm Quang Trung - Sân Golf - Long Biên - C145.11-OD",
+   "location": "Phưng Long Biên, Thành ph Hà Ni",
+   "ward": "Phưng Long Biên"
+  },
+  {
+   "id": "cam_c162_14",
+   "code": "C162.14",
+   "search": "C162.14",
+   "name": "Hoàng Quc Vit - Nghĩa Tân - C162.14-PTZ",
+   "location": "323 Hoàng Quc Vit, Phưng Nghĩ...",
+   "ward": "Phưng Nghĩa Đô"
+  },
+  {
+   "id": "cam_c163_12",
+   "code": "C163.12",
+   "search": "C163.12",
+   "name": "Hoàng Quc Vit - Nguyn Phong - Săc - C163.12-PTZ",
+   "location": "148 Hoàng Quc Vit, Phưng Nghĩ...",
+   "ward": "Phưng Nghĩa Đô"
+  },
+  {
+   "id": "cam_c161_14",
+   "code": "C161.14",
+   "search": "C161.14",
+   "name": "Hoàng Quc Vit - Nguyn Văn - Huyên - C161.14-PTZ",
+   "location": "50 Hoàng Quc Vit, Phưng Nghĩa .",
+   "ward": "Phưng Nghĩa Đô"
+  },
+  {
+   "id": "cam_c164_08",
+   "code": "C164.08",
+   "search": "C164.08",
+   "name": "Hoàng Quc Vit - Phm Tun Tài - C164.08-PTZ",
+   "location": "437 Hoàng Quc Vit, Phung Nghĩ...",
+   "ward": "Phưng Nghĩa Đô"
+  },
+  {
+   "id": "cam_c118_07",
+   "code": "C118.07",
+   "search": "C118.07",
+   "name": "Giàng Võ-Cát Linh - C118.07-OD",
+   "location": "63 Hoàng Quc Vit, Phưng Nghĩa ..",
+   "ward": "Phưng Nghĩa Đô"
+  },
+  {
+   "id": "cam_c120_09",
+   "code": "C120.09",
+   "search": "C120.09",
+   "name": "Giang Võ-Láng H - C120.09-OD",
+   "location": "S 145 Trân Cung, Phưng Nghĩa Đ...",
+   "ward": "Phưng Nghĩa Đô"
+  },
+  {
+   "id": "cam_c121_09",
+   "code": "C121.09",
+   "search": "C121.09",
+   "name": "Láng H-Thái Hà - C121.09-OD",
+   "location": "437 Hoàng Quc Vit, Phưng Ngh...",
+   "ward": "Phưng Nghĩa Đô"
+  },
+  {
+   "id": "cam_c160_02",
+   "code": "C160.02",
+   "search": "C160.02",
+   "name": "Bui - Hoàng Hoa Thám",
+   "location": "",
+   "ward": "Phưng Ngc Hà"
+  },
+  {
+   "id": "cam_c075_08",
+   "code": "C075.08",
+   "search": "C075.08",
+   "name": "Kim Mã - Tr s Liên Hip Quc - C075.08-PTZ",
+   "location": "Kim Mã, Phưng Ngc Hà, Thành ph...",
+   "ward": "Phưng Ngc Hà"
+  },
+  {
+   "id": "cam_c074_05",
+   "code": "C074.05",
+   "search": "C074.05",
+   "name": "Kim Mã - Vn Bo - C074.05-PTZ",
+   "location": "2C P. Vn Phúc, Phưng Ngc Hà, T...",
+   "ward": "Phưng Ngc Hà"
+  },
+  {
+   "id": "cam_c109_10",
+   "code": "C109.10",
+   "search": "C109.10",
+   "name": "Liu Giai-Di Cãn - C109.10-PTZ",
+   "location": "223 Đi Cn, Phưng Ngc Hà, Thà..",
+   "ward": "Phưng Ngc Hà"
+  },
+  {
+   "id": "cam_c075_07",
+   "code": "C075.07",
+   "search": "C075.07",
+   "name": "CATP_Kim Mã - Tr s Liên Hip - Quc - C075.07-OD",
+   "location": "Kim Mã, Phưng Ngc Hà, Thành ph...",
+   "ward": "Phưng Ngc Hà"
+  },
+  {
+   "id": "cam_c073_09",
+   "code": "C073.09",
+   "search": "C073.09",
+   "name": "CATP_Núi Trúc - Kim Mã - C073.09-OD",
+   "location": "20 P. Kim Mã, Phưng Ngc Hà, Thà...",
+   "ward": "Phưng Ngc Hà"
+  },
+  {
+   "id": "cam_c117_09",
+   "code": "C117.09",
+   "search": "C117.09",
+   "name": "Trän Duy Hung-Hoàng Minh Giám - C117.09-OD",
+   "location": "47 Lc Long Quân, Phưng Ngc Hà...",
+   "ward": "Phưng Ngc Hà"
+  },
+  {
+   "id": "cam_c119_08",
+   "code": "C119.08",
+   "search": "C119.08",
+   "name": "Ging Võ-Trân Huy Liu",
+   "location": "",
+   "ward": "Phưng Ô Ch Da"
+  },
+  {
+   "id": "cam_c127_08",
+   "code": "C127.08",
+   "search": "C127.08",
+   "name": "La Thành-Hoàng Cãu",
+   "location": "",
+   "ward": "Phưng Ô Ch Da"
+  },
+  {
+   "id": "cam_c126_08",
+   "code": "C126.08",
+   "search": "C126.08",
+   "name": "Ô Ch Dùa-Hoàng Cu",
+   "location": "",
+   "ward": "Phưng Ô Ch Da"
+  },
+  {
+   "id": "cam_c119_07",
+   "code": "C119.07",
+   "search": "C119.07",
+   "name": "CATP_Ging Võ-Trän Huy Liu - C119.07-OD",
+   "location": "0",
+   "ward": "Phưng Ô Ch Da"
+  },
+  {
+   "id": "cam_c127_07",
+   "code": "C127.07",
+   "search": "C127.07",
+   "name": "CATP_La Thành-Hoàng Cu - C127.07-OD",
+   "location": "236 La Thành, Phưng Ô Ch Da, ...",
+   "ward": "Phưng Ô Ch Da"
+  },
+  {
+   "id": "cam_c101_06",
+   "code": "C101.06",
+   "search": "C101.06",
+   "name": "CATP_Ô Ch Da - C101.06-OD",
+   "location": "312 P. Tôn Đc Thng, Phưng Ô Ch...",
+   "ward": "Phưng Ô Ch Da"
+  },
+  {
+   "id": "cam_c101_07",
+   "code": "C101.07",
+   "search": "C101.07",
+   "name": "CATP_Ô Ch Da - C101.07-OD",
+   "location": "Ô Ch Da Mi (1  Ch Da ), P...",
+   "ward": "Phưng Ô Ch Da"
+  },
+  {
+   "id": "cam_c149_08",
+   "code": "C149.08",
+   "search": "C149.08",
+   "name": "An Dương Vương-Đưng Dn Cu - Nht Tân - C149.08-PTZ",
+   "location": "Ngách 173, T 27, Cm 4, S 30 An ..",
+   "ward": "Phưng Phú Thưng"
+  },
+  {
+   "id": "cam_c137_13",
+   "code": "C137.13",
+   "search": "C137.13",
+   "name": "CATP_Trung Chinh - Tôn Tht - Tùng - C137.13-OD",
+   "location": "Bo Tàng Không Quân, 171 Trưng C...",
+   "ward": "Phưng Phương Lit"
+  },
+  {
+   "id": "cam_c159_08",
+   "code": "C159.08",
+   "search": "C159.08",
+   "name": "Lc Long Quân - Thy Khuê - C159.08-PTZ",
+   "location": "531 Lc Long Quân, Phung Tây Hồ,..",
+   "ward": "Phưng Tây Hồ"
+  },
+  {
+   "id": "cam_c079_06",
+   "code": "C079.06",
+   "search": "C079.06",
+   "name": "Âu Cσ - UBND Nht Tân",
+   "location": "",
+   "ward": "Phưng Tây Hồ"
+  },
+  {
+   "id": "cam_c082_09",
+   "code": "C082.09",
+   "search": "C082.09",
+   "name": "CATP_Thanh Niên - Yên Ph - C082.09-OD",
+   "location": "1 Nghi Tàm, Phưng Tây H, Thành ...",
+   "ward": "Phưng Tây Hồ"
+  },
+  {
+   "id": "cam_c081_07",
+   "code": "C081.07",
+   "search": "C081.07",
+   "name": "CATP_Âu Cα - T Liên",
+   "location": "",
+   "ward": "Phưng Tây Hồ"
+  },
+  {
+   "id": "cam_c079_05",
+   "code": "C079.05",
+   "search": "C079.05",
+   "name": "CATP_Âu Cσ - UBND Nht Tân - C079.05-OD",
+   "location": "391 Âu Co, Phưng Tây H, Thành p...",
+   "ward": "Phưng Tây Hồ"
+  },
+  {
+   "id": "cam_c080_07",
+   "code": "C080.07",
+   "search": "C080.07",
+   "name": "CATP_Âu Cσ - Xuân Diu - C080.07-OD",
+   "location": "Qung An, Phưng Tây Hồ, Thành p...",
+   "ward": "Phưng Tây Hồ"
+  },
+  {
+   "id": "cam_c103_05",
+   "code": "C103.05",
+   "search": "C103.05",
+   "name": "Lê Dun-Nguyn Du - C103.05-OD",
+   "location": "76 An Dương Vương, Phưng Tây H...",
+   "ward": "Phưng Tây Hồ"
+  },
+  {
+   "id": "cam_c116_07",
+   "code": "C116.07",
+   "search": "C116.07",
+   "name": "Trn Duy Hung-Hoàng Đo Thúy - C116.07-OD",
+   "location": "531 Lc Long Quân, Phung Tây Ho,...",
+   "ward": "Phưng Tây Hồ"
+  },
+  {
+   "id": "cam_c088_06",
+   "code": "C088.06",
+   "search": "C088.06",
+   "name": "Trân Khánh Dư - Cu Đt - C088.06-PTZ",
+   "location": "Phưng Tây Hoa Lư, Tinh Ninh Bình, ..",
+   "ward": "Phưng Tây Hoa Lư"
+  },
+  {
+   "id": "cam_c125_09",
+   "code": "C125.09",
+   "search": "C125.09",
+   "name": "CATP_Lê Văn Lương-Hoàng Minh - Giám - C125.09-OD",
+   "location": "198 Nguyn Tuân, Phưng Thanh Xu...",
+   "ward": "Phung Thanh Xuân"
+  },
+  {
+   "id": "cam_c182_08",
+   "code": "C182.08",
+   "search": "C182.08",
+   "name": "Phm Hùng - TT Hi ngh Quc Gia - C182.08-PTZ",
+   "location": "Vành Đai 3, Phưng T Liêm, Thành ..",
+   "ward": "Phưng Tù Liêm"
+  },
+  {
+   "id": "cam_c106_09",
+   "code": "C106.09",
+   "search": "C106.09",
+   "name": "Gii Phóng - Tương Mai",
+   "location": "",
+   "ward": "Phưng Tương Mai"
+  },
+  {
+   "id": "cam_c140_15",
+   "code": "C140.15",
+   "search": "C140.15",
+   "name": "Minh Khai - Tam Trinh - C140.15-.PTZ",
+   "location": "352 Kim Ngưu, Phung Tương Mai, ...",
+   "ward": "Phưng Tương Mai"
+  },
+  {
+   "id": "cam_c139_13",
+   "code": "C139.13",
+   "search": "C139.13",
+   "name": "CATP_Bch Mai - Di La",
+   "location": "",
+   "ward": "Phưng Tương Mai"
+  },
+  {
+   "id": "cam_c103_06",
+   "code": "C103.06",
+   "search": "C103.06",
+   "name": "Lê Dun-Nguyn Du",
+   "location": "",
+   "ward": "Phưng Văn Miu - Quc T Giám"
+  },
+  {
+   "id": "cam_c099_10",
+   "code": "C099.10",
+   "search": "C099.10",
+   "name": "Phm Ngc Thch - Xã Đàn - C099.10-PTZ",
+   "location": "Xã Đàn, Phưng Văn Miu - Quc T..",
+   "ward": "Phưng Văn Miu - Quc T Giám"
+  },
+  {
+   "id": "cam_c100_13",
+   "code": "C100.13",
+   "search": "C100.13",
+   "name": "Xã Đàn - Nam Dồng - C100.13-PTZ",
+   "location": "2R7M+PJQ, P.Trung Phng, Phung ...",
+   "ward": "Phưng Văn Miu - Quc T Giám"
+  },
+  {
+   "id": "cam_c099_09",
+   "code": "C099.09",
+   "search": "C099.09",
+   "name": "CATP_Phm Ngc Thch - Xã Đàn - C099.09-OD",
+   "location": "Xã Đàn, Phưng Văn Miu - Quc T..",
+   "ward": "Phưng Văn Miu - Quc T Giám"
+  },
+  {
+   "id": "cam_c072_09",
+   "code": "C072.09",
+   "search": "C072.09",
+   "name": "CATP_Tôn Đc Thng-Cát Linh - C072.09-OD",
+   "location": "215 P. Tôn Đc Thng, Phưng Văn ..",
+   "ward": "Phưng Văn Miu - Quc T Giám"
+  },
+  {
+   "id": "cam_c100_14",
+   "code": "C100.14",
+   "search": "C100.14",
+   "name": "CATP_Xã Đàn - Nam Dồng - C100.14-OD",
+   "location": "370 Kim Liên Mi, Phưng Văn Miu...",
+   "ward": "Phưng Văn Miu - Quc T Giám"
+  },
+  {
+   "id": "cam_c191_13",
+   "code": "C191.13",
+   "search": "C191.13",
+   "name": "CATP_Lĩnh Nam - Vành Đai 3 - C191.13-OD",
+   "location": "663 Lĩnh Nam, Phung Vĩnh Hung, ...",
+   "ward": "Phung Vĩnh Hung"
+  },
+  {
+   "id": "cam_c191_14",
+   "code": "C191.14",
+   "search": "C191.14",
+   "name": "CATP_Lĩnh Nam - Vành Dai 3 - C191.14-OD",
+   "location": "655 Līnh Nam, Phưng Vĩnh Hưng, .…",
+   "ward": "Phung Vĩnh Hung"
+  },
+  {
+   "id": "cam_c140_13",
+   "code": "C140.13",
+   "search": "C140.13",
+   "name": "CATP_Minh Khai - Tam Trinh - C140.13-OD",
+   "location": "350B Minh Khai, Phưng Vĩnh Tuy, ...",
+   "ward": "Phung Vĩnh Tuy"
+  },
+  {
+   "id": "cam_c140_14",
+   "code": "C140.14",
+   "search": "C140.14",
+   "name": "CATP_Minh Khai - Tam Trinh - C140.14-OD",
+   "location": "17 Tam Trinh, Phưng Vĩnh Tuy, Thà...",
+   "ward": "Phung Vĩnh Tuy"
+  },
+  {
+   "id": "cam_c094_09",
+   "code": "C094.09",
+   "search": "C094.09",
+   "name": "CATP_Trân Khát Chân - Lò Đúc - C094.09-OD",
+   "location": "Trân Khát Chân, Phưng Vĩnh Tuy, T...",
+   "ward": "Phung Vĩnh Tuy"
+  },
+  {
+   "id": "cam_c125_10",
+   "code": "C125.10",
+   "search": "C125.10",
+   "name": "Lê Văn Lương-Hoàng Minh Giám - C125.10-PTZ",
+   "location": "Lê Văn Lương, Phưng Yên Hòa, Thà...",
+   "ward": "Phung Yên Hòa"
+  },
+  {
+   "id": "cam_c124_10",
+   "code": "C124.10",
+   "search": "C124.10",
+   "name": "Lê Văn Lương-Hoàng Đo Thúy - C124.10-.PTZ",
+   "location": "Tò2 nbà 18T",
+   "ward": "Phung Yên Hòa"
+  },
+  {
+   "id": "cam_c183_32",
+   "code": "C183.32",
+   "search": "C183.32",
+   "name": "Phm Hùng - Trân Duy Hưng - C183.32-PTZ",
+   "location": "Phm Hùng, Phưng Yên Hòa, Thàn...",
+   "ward": "Phưng Yên Hòa"
+  },
+  {
+   "id": "cam_c183_31",
+   "code": "C183.31",
+   "search": "C183.31",
+   "name": "Phm Hùng - Trân Duy Hưng - C183.31-PTZ",
+   "location": "Phm Hùng, Phưng Yên Hòa, Thàn.",
+   "ward": "Phưng Yên Hòa"
+  },
+  {
+   "id": "cam_c190_07",
+   "code": "C190.07",
+   "search": "C190.07",
+   "name": "CATP_Tam Chinh - Vành Đai 3 (Đồ - Mui-Cãu T.Trì) - C190.07-A-VIO",
+   "location": "Tam Trinh, Phung Yên S, Thành p...",
+   "ward": "Phưng Yên S"
+  },
+  {
+   "id": "cam_c194_10",
+   "code": "C194.10",
+   "search": "C194.10",
+   "name": "Võ Văn Kit - Quang Minh - C194.10-PTZ",
+   "location": "83 Phùng Th Chính, Xã Quang Minh...",
+   "ward": "Xã Quang Minh"
+  },
+  {
+   "id": "cam_c194_09",
+   "code": "C194.09",
+   "search": "C194.09",
+   "name": "CATP_Võ Văn Kit - Quang Minh - C194.09-OD",
+   "location": "83 Phùng Th Chính, Xã Quang Minh...",
+   "ward": "Xã Quang Minh"
+  }
+ ]
+}

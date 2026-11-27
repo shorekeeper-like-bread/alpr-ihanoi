@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+logs/*
+evidences/*
+outbox/*
+debug_crops/
+data/models/*
+data/samples/*
+!**/.gitkeep
+.env
+config.yaml.bak-*
+phone_mirror.json
+# --- thêm 27/11 trước khi công khai ---
+.pytest_cache/
+runs/
+# danh sách xe mất cắp của người dùng (dữ liệu cá nhân) — dùng data/stolen_vehicles.example.txt làm mẫu
+data/stolen_vehicles.txt
+# model/trọng số không đưa lên (nặng, giấy phép riêng) — chỉ giữ file ghi nguồn gốc
+!data/models/*.SOURCE.txt

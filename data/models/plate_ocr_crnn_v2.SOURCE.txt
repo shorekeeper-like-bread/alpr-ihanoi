@@ -1,0 +1,3 @@
+plate_ocr_crnn_v2.onnx — bộ đọc dòng chữ biển VN tự train (CRNN+CTC, modules/plate_crnn.py), tools/train_plate_ocr.py 2026-11-26 21:01.
+Dữ liệu: Kaggle topkek69/vietnamese-license-plate-ocr (Apache 2.0) — ..\datasets_ext\kaggle\topkek69_vn_plate_ocr\data\labels\crop_labels.csv (thật, trừ 15% val) + ..\datasets_ext\kaggle\topkek69_vn_plate_ocr\data\labels\gen_labels.csv (tổng hợp). 30430 dòng train.
+Val 1656 dòng / 1007 biển thật (danh sách: plate_ocr_crnn_v2.val_names.txt): dòng đúng 0.551, CER 0.249.

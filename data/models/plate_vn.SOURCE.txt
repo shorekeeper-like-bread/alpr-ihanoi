@@ -1,0 +1,18 @@
+plate_vn.pt / plate_vn.onnx — model phát hiện biển số VN (1 lớp: license_plate), YOLO26n, fine-tune 26/11/2026.
+Gốc: plate_det.pt (HF Cuonglam/vn-lp-y26, MIT — xem plate_det.SOURCE.txt).
+Dữ liệu (người dùng đồng ý tải 26/11 17:45, tải công khai từ Kaggle, ảnh có biển thật — chỉ để trên máy này):
+  - tanhphp/vietnamese-license-plates (Apache 2.0): ~2.25k ảnh, xe máy/ô tô/tải, đêm, mờ, biển nhỏ/xa/nghiêng
+  - miahuynh04/vietnamese-license-plate-detection (MIT): 8259 ảnh YOLO, phần lớn 472x303 (cổng bãi xe)
+  Gộp bằng tools/build_plate_dataset.py → ..\datasets_ext\plate_train: train 15607 ảnh (gồm bản "camera xa": biển thu về
+  10–28 px + JPEG + phóng lại), val 1871 ảnh gốc + 1488 ảnh camera xa (split sẵn của nguồn).
+Train: tools/train_yolo.py --task plate --keep-split --epochs 30 --freeze 0 --lr0 0.001 --degrade 0.5 --batch 32;
+  bị gián đoạn ở epoch 15 (GPU tranh với phiên khác) rồi train tiếp `--resume` đủ 30 epoch; best.pt = epoch 17
+  (val gộp: P .991 R .990 mAP50 .994 mAP50-95 .737). plate_vn.onnx xuất FP32 (`export_engines.py --fp32`): FP16 mất
+  3/18 lần đọc trên iHanoi, FP32 không chậm hơn. Bản epoch 10 cũ: plate_vn_e10.{pt,onnx}.
+Đo trên val (ảnh chưa thấy), plate_det cũ → epoch 10 → bản cuối:
+  ảnh gốc:     R 0.942 → 0.990 → 0.990 · mAP50-95 0.759 → 0.728 → 0.733
+  camera xa:   R 0.869 → 0.989 → 0.991 · mAP50 0.913 → 0.995 → 0.994 · mAP50-95 0.636 → 0.738 → 0.742
+Camera iHanoi thật (2222 khung, 217 camera): biển phát hiện 85 → 1187 (p50 cao 17 px). Với OCR consensus (rapidocr +
+  plate_ocr_crnn_v2): 18 lần đọc hợp lệ / 7 biển, kiểm mắt 15 đúng chắc chắn + 3 lần một biển 2 dòng rất nhỏ hợp lý,
+  0 sai rõ ràng (cấu hình gốc plate_det + rapidocr: 15 lần, 14 đúng 1 sai, 5 biển).
+Quay về model cũ: detector.plate_model: data/models/plate_det.engine (hoặc plate_vn_e10.engine).

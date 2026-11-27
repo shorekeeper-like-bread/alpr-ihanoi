@@ -1,0 +1,34 @@
+# Phiên bản đã KIỂM CHỨNG trên máy (2026-11-26, Python 3.12.10, RTX 5050 sm_120). Code dựa vào API của đúng các bản
+# này (vd ultralytics 8.4: quantize thay half, BYTETracker(args); mss 10.2: mss.MSS) — nâng cấp thì chạy lại pytest.
+# torch/torchvision cài riêng (cu128):
+#   pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+ultralytics==8.4.218
+opencv-contrib-python==4.10.0.84   # bản duy nhất của cv2 (có dnn_superres) — xem README về xung đột cv2
+numpy==2.3.5
+mss==10.2.0
+PyGetWindow==0.0.9
+rapidfuzz==3.14.6
+pydantic==2.14.4
+PyYAML==6.0.2
+ruamel.yaml==0.19.1                # select_roi.py ghi config.yaml mà giữ nguyên comment
+lap==0.5.14                        # ByteTrack của ultralytics (auto-install đã tắt nên phải khai báo)
+requests==2.34.2
+rich==15.0.0
+tzdata==2026.6                     # bắt buộc trên Windows cho zoneinfo (giờ VN)
+psutil==7.2.2
+nvidia-ml-py==13.615.71            # module pynvml
+pytest==9.2.0
+onnx==1.23.2                       # export ONNX + check_env
+onnxruntime-gpu[cuda,cudnn]==1.32.0   # OCR + detector ONNX; DLL CUDA 13 qua pip (thứ tự nạp: modules/gpu_env.py)
+# Phụ thuộc của rapidocr (rapidocr cài --no-deps để không kéo opencv-python-headless đè cv2):
+pyclipper==1.4.0
+shapely==2.2.0
+six==1.17.0
+pillow==13.0.0
+tqdm==4.70.1
+omegaconf==2.4.0
+antlr4-python3-runtime==4.13.2
+colorlog==6.12.0
+# rapidocr — CÀI RIÊNG: pip install --no-deps rapidocr==3.10.0
+# tuỳ chọn: tensorrt (engine), playwright, windows-capture, huggingface_hub (chỉ để tải lại plate_det)
+# KHÔNG dùng: paddlepaddle-gpu / paddleocr (Smart App Control chặn DLL trên máy này)

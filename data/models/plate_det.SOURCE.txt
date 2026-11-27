@@ -1,0 +1,10 @@
+plate_det.pt — model phát hiện biển số VN (1 lớp: license_plate), YOLO26n, 2.50M tham số.
+Nguồn: https://huggingface.co/Cuonglam/vn-lp-y26 (commit 088e108fa12974e8617b445a2bc9191331933771), file best.pt,
+giấy phép MIT. Tải 2026-11-26 với sự đồng ý của người dùng ("Dùng model HF có sẵn").
+sha256: 5f5095ecde08c4c1... (đầy đủ: xem lệnh kiểm tra bên dưới)
+Dữ liệu train (theo repo): Roboflow tonganhhuy/vietnamese-car-license-plate (~8.5k) + winter2897 (~6k); 100 epoch, imgsz 640.
+Chỉ số val của tác giả (ảnh chụp gần): P 0.990 R 0.993 mAP50 0.995 mAP50-95 0.762 — CHƯA phản ánh camera giao thông xa.
+Kiểm tra an toàn trước khi nạp: phân tích tĩnh pickle (pickletools, không thực thi): chỉ import torch.*, ultralytics.nn.*,
+collections.OrderedDict, __builtin__.set — không có os/subprocess/eval/exec/open/socket.
+Thay bằng model tự train (P7) khi có: ghi đè plate_det.pt và cập nhật file này.
+5f5095ecde08c4c1ecd35f94422c4f87b09bd775b896fba31576e010fb051443

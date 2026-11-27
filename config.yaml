@@ -1,0 +1,90 @@
+source:
+  type: phone  # mss | replay | playwright | phone (xoay vòng camera iHanoi qua điện thoại)
+  window_title: "ALPR iHanoi"         # cửa sổ scrcpy chiếu app iHanoi (tools/phone_mirror.py); trước là trình duyệt
+  capture_fps: 10
+  change_threshold: 0.3     # mean absdiff (0-255) 160x90. Đặc tả: 2.0 — đo trên camera iHanoi thật (26/11): 2.0 bỏ 34% frame MỚI của video LIVE, 0.3 bỏ 0 (ảnh y hệt = 0 vẫn bị loại)
+  force_every_s: 10
+  replay_path: data/samples/          # dùng khi type=replay
+  replay_refresh_s: 3.0               # giả lập web cập nhật 3s/lần
+  replay_crop_rois: false             # true: ảnh replay là ảnh cả cửa sổ web → cắt theo roi
+  replay_loop: false                  # true: hết ảnh thì phát lại từ đầu
+  window_size: [1084, 751]            # [w, h] cửa sổ lúc chọn ROI (select_roi.py tự ghi); lệch → cảnh báo
+  cameras:                  # toạ độ tương đối so với cửa sổ; tạo bằng tools/select_roi.py
+  - id: hqv_nvh
+    name: Hoàng Quốc Việt - Nguyễn Văn Huyên (C161.14-PTZ)
+    roi: [2, 45, 1080, 704]
+    ignore_masks: [[20, 610, 150, 80], [970, 600, 110, 104]]
+    location: 50 Hoàng Quốc Việt, Phường Nghĩa Đô, Hà Nội
+phone_rotation:  # xoay vòng camera trong app iHanoi (app tự thoát màn camera sau ~90s)
+  dwell_s: 80
+  settle_s: 4
+  adb_path: ../tools_ext/scrcpy/adb.exe
+  cameras: []  # camera khai báo tay (ưu tiên đứng đầu vòng); để trống = chỉ dùng catalog
+  catalog: data/ihanoi_cameras.json # 220 camera quét từ app iHanoi (tools/scan_ihanoi_catalog.py)
+  catalog_wards: [] # lọc theo phường, vd ["cau giay", "nghia do"]; trống = TOÀN BỘ
+  priority_file: data/camera_quality.json  # tools/rank_cameras.py: camera đọc biển tốt được ghé nhiều hơn
+  priority_min_score: 50
+  priority_repeat: 3
+  freeze_skip_s: 20 # video trong app đứng hình (khung y hệt) ≥ 20s → sang camera kế (26/11: C069.10 đứng ~45s/80s); 0 = tắt
+  capture: adb      # adb: screencap, không cần cửa sổ (bền 24/24) · window: cửa sổ scrcpy + mss (~10 fps, phải luôn hiện)
+  adb_workers: 3
+  adb_format: raw   # raw RGBA không nén: 2.88 ảnh/s vs PNG 1.48 (đo 26/11, app đang phát video); png = như cũ
+  adb_raw_rows: 1160 # hàng 0..1160 = thanh trạng thái + video (224..928) + tên/mã/địa chỉ camera (y≈984–1118)
+  keep_awake: true  # main.py tự chạy scrcpy ẩn để giữ điện thoại thức
+  video_crop: [1080, 704, 0, 224] # W,H,X,Y khung video trong màn 'Chi tiết camera' của iHanoi (pixel gốc Galaxy A34 1080x2340)
+detector:
+  vehicle_model: data/models/vehicle_vn.engine   # YOLO11n fine-tune trên 1429 khung iHanoi, thầy yolo11x (26/11); gốc COCO: yolo11n.pt
+  plate_model: data/models/plate_vn.engine       # YOLO26n fine-tune 26/11 trên Kaggle VN (tanhphp+miahuynh04) + bản "camera xa", 30 epoch (best ep17); iHanoi: 85 → 1187 biển. Cũ: plate_det.engine / plate_vn_e10
+  imgsz: 640                    # tầng BIỂN (crop xe → letterbox 640)
+  vehicle_imgsz: [704, 1088]    # tầng XE: giữ độ phân giải gốc khung video 1080x704 (ở 640 bỏ sót ~43% xe, đo 26/11)
+  vehicle_conf: 0.25            # đặc tả 0.35; đo 26/11 (134 khung thật, so nhãn thầy): 0.35 recall 0.46 → 0.25 recall 0.80, precision 0.70→0.73
+  riders: true                  # người lái xe máy (ban đêm YOLO chỉ thấy người) → tính là xe 2 bánh
+  vehicle_tiles: 2              # thêm lượt chia 2x2 ô (xe nhỏ ở xa): 26/11 recall 0.48 → 0.74 so nhãn thầy, 17 → 65 ms/khung
+  plate_conf: 0.30
+  min_plate_h_px: 12
+enhancer:
+  upscale: 3
+  superres: {enabled: false, model: data/models/FSRCNN_x3.pb}
+  variants: [raw, clahe, sharp]       # thêm 'bin' nếu muốn thử
+ocr:
+  backend: consensus        # rapidocr + CRNN biển VN phải đọc RA CÙNG chữ (26/11: 1007 biển thật chưa thấy, đúng/hợp lệ 71.5% → 98.2%; iHanoi 14/15 → 12/12). rapidocr | crnn | consensus | paddle (bị SAC chặn)
+  crnn_model: data/models/plate_ocr_crnn_v2.onnx  # v2: + 8000 biển giả, wd 5e-4 (iHanoi 18 lần đọc/7 biển vs v1 15/6); v1: plate_ocr_crnn.onnx
+  batch_size: 16
+  two_line_aspect_max: 2.0
+  min_two_line_h_px: 20     # biển 2 dòng thấp hơn → không OCR. 32 với rapidocr (sai 5/5 dưới 32px); consensus 26/11: 2 dòng 20px đúng 22/22, 28px 143/146 → 20
+aggregator:
+  track_timeout_s: 4        # tăng 15 nếu web refresh chậm
+  max_reads_per_track: 8
+  max_active_tracks: 50
+watchlist:
+  path: data/stolen_vehicles.txt
+  fuzzy_threshold: 85
+  suspect_min_hits: 2
+  reload_every_s: 30
+alert:
+  cooldown_s: 300
+  sound_file: data/alarm.wav
+  popup: true
+  discord:                  # webhook URL + user id lấy từ ENV: ALPR_DISCORD_WEBHOOK, ALPR_DISCORD_USER_ID
+    enabled: false          # 26/11 người dùng bỏ Discord: cảnh báo chuyển vào chat Claude (tools/watch_alerts.py). Bật lại: true + đặt ENV
+    send_suspect: true      # SUSPECT cũng gửi (gắn nhãn "cần xác minh")
+    attach_raw_fullwindow: true
+    max_file_mb: 8
+    timeout_s: 10
+    max_retries: 4
+    outbox_dir: outbox/
+    flush_every_s: 60
+  telegram: {enabled: false, send_photo: true}     # token/chat_id lấy từ ENV
+storage:
+  evidence_dir: evidences/
+  retention_days: 30
+  max_evidence_gb: 2.0
+  janitor_interval_s: 600
+debug:
+  save_unmatched_crops: false         # chỉ bật khi thu dữ liệu train (24h/500MB)
+  save_train_frames: false           # thu frame camera để train YOLO → debug_crops/train/images (24h/500MB)
+  train_frames_every_s: 6
+gpu:
+  device: 0
+  half: true
+  vram_budget_gb: 5.0

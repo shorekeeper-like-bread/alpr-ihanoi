@@ -1,0 +1,69 @@
+# Config MẪU cố định cho test (bản config.yaml lúc trước khi ghi camera thật, 2026-11-25). Không sửa theo config đang chạy.
+source:
+  type: mss                 # mss | replay | playwright
+  window_title: "ALPR iHanoi"         # cửa sổ scrcpy chiếu app iHanoi (tools/phone_mirror.py); trước là trình duyệt
+  capture_fps: 10
+  change_threshold: 2.0     # mean absdiff (0-255) trên ảnh 160x90
+  force_every_s: 10
+  replay_path: data/samples/          # dùng khi type=replay
+  replay_refresh_s: 3.0               # giả lập web cập nhật 3s/lần
+  replay_crop_rois: false             # true: ảnh replay là ảnh cả cửa sổ web → cắt theo roi
+  replay_loop: false                  # true: hết ảnh thì phát lại từ đầu
+  window_size: null                   # [w, h] cửa sổ lúc chọn ROI (select_roi.py tự ghi); lệch → cảnh báo
+  cameras:                  # toạ độ tương đối so với cửa sổ; tạo bằng tools/select_roi.py
+    - id: cam01
+      name: "Ngã tư A"
+      roi: [120, 210, 640, 360]       # x, y, w, h
+      ignore_masks: [[0, 0, 220, 30]] # che timestamp
+      location: "Ngã tư Nguyễn Văn Linh – Nguyễn Hữu Thọ, Q.7, TP.HCM"   # gửi kèm cảnh báo
+      lat: 10.7296                    # tuỳ chọn → link Google Maps
+      lon: 106.7219
+detector:
+  vehicle_model: data/models/yolo11n.engine
+  plate_model: data/models/plate_det.engine
+  imgsz: 640
+  vehicle_conf: 0.35
+  plate_conf: 0.30
+  min_plate_h_px: 12
+enhancer:
+  upscale: 3
+  superres: { enabled: false, model: data/models/FSRCNN_x3.pb }
+  variants: [raw, clahe, sharp]       # thêm 'bin' nếu muốn thử
+ocr:
+  backend: rapidocr         # paddle | rapidocr — Plan B: Smart App Control chặn DLL Paddle trên máy này (2026-11-25)
+  batch_size: 16
+  two_line_aspect_max: 2.0
+aggregator:
+  track_timeout_s: 4        # tăng 15 nếu web refresh chậm
+  max_reads_per_track: 8
+  max_active_tracks: 50
+watchlist:
+  path: data/stolen_vehicles.txt
+  fuzzy_threshold: 85
+  suspect_min_hits: 2
+  reload_every_s: 30
+alert:
+  cooldown_s: 300
+  sound_file: data/alarm.wav
+  popup: true
+  discord:                  # webhook URL + user id lấy từ ENV: ALPR_DISCORD_WEBHOOK, ALPR_DISCORD_USER_ID
+    enabled: true
+    send_suspect: true      # SUSPECT cũng gửi (gắn nhãn "cần xác minh")
+    attach_raw_fullwindow: true
+    max_file_mb: 8
+    timeout_s: 10
+    max_retries: 4
+    outbox_dir: outbox/
+    flush_every_s: 60
+  telegram: { enabled: false, send_photo: true }   # token/chat_id lấy từ ENV
+storage:
+  evidence_dir: evidences/
+  retention_days: 30
+  max_evidence_gb: 2.0
+  janitor_interval_s: 600
+debug:
+  save_unmatched_crops: false         # chỉ bật khi thu dữ liệu train (24h/500MB)
+gpu:
+  device: 0
+  half: true
+  vram_budget_gb: 5.0

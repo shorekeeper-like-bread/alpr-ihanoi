@@ -1,0 +1,5 @@
+yolo11x.pt — model THẦY để gán nhãn giả (tools/pseudo_label.py --teacher), KHÔNG dùng lúc chạy pipeline.
+Nguồn: https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11x.pt (bản chính thức Ultralytics, AGPL-3.0)
+Tải: 2026-11-26 12:07 theo đồng ý của người dùng. Kích thước 114636239 byte.
+sha256: 7bc158aa95c0ebfdd87f70f01653c1131b93e92522dbe15c228bcd742e773a24
+Quét tĩnh pickle trước khi nạp: 28 global, chỉ torch/ultralytics/collections/__builtin__.set.

@@ -1,0 +1,115 @@
+# config_collect.yaml — CHỈ để thu khung hình chấm điểm camera chưa chấm (tools/rank_cameras.py).
+# Giống config.yaml nhưng: catalog = 125 camera chưa có dữ liệu, dwell 30s, lưu khung mỗi 3s, không ưu tiên.
+# Chạy: .venv\Scripts\python.exe main.py --config config_collect.yaml --collect-train --duration 9000 --no-sound --no-popup
+source:
+  type: phone
+  window_title: ALPR iHanoi
+  capture_fps: 10
+  change_threshold: 0.3
+  force_every_s: 10
+  replay_path: data/samples/
+  replay_refresh_s: 3.0
+  replay_crop_rois: false
+  replay_loop: false
+  window_size:
+  - 1084
+  - 751
+  cameras:
+  - id: hqv_nvh
+    name: Hoàng Quốc Việt - Nguyễn Văn Huyên (C161.14-PTZ)
+    roi:
+    - 2
+    - 45
+    - 1080
+    - 704
+    ignore_masks:
+    - - 20
+      - 610
+      - 150
+      - 80
+    - - 970
+      - 600
+      - 110
+      - 104
+    location: 50 Hoàng Quốc Việt, Phường Nghĩa Đô, Hà Nội
+phone_rotation:
+  dwell_s: 30
+  settle_s: 4
+  adb_path: ../tools_ext/scrcpy/adb.exe
+  cameras: []
+  catalog: data/ihanoi_cameras_unrated.json
+  catalog_wards: []
+  priority_file: null
+  priority_min_score: 50
+  priority_repeat: 3
+  capture: adb
+  adb_workers: 3
+  keep_awake: true
+  video_crop:
+  - 1080
+  - 704
+  - 0
+  - 224
+detector:
+  vehicle_model: data/models/yolo11n.engine
+  plate_model: data/models/plate_det.engine
+  imgsz: 640
+  vehicle_imgsz:
+  - 704
+  - 1088
+  vehicle_conf: 0.25
+  riders: true
+  vehicle_tiles: 2
+  plate_conf: 0.3
+  min_plate_h_px: 12
+enhancer:
+  upscale: 3
+  superres:
+    enabled: false
+    model: data/models/FSRCNN_x3.pb
+  variants:
+  - raw
+  - clahe
+  - sharp
+ocr:
+  backend: rapidocr
+  batch_size: 16
+  two_line_aspect_max: 2.0
+aggregator:
+  track_timeout_s: 4
+  max_reads_per_track: 8
+  max_active_tracks: 50
+watchlist:
+  path: data/stolen_vehicles.txt
+  fuzzy_threshold: 85
+  suspect_min_hits: 2
+  reload_every_s: 30
+alert:
+  cooldown_s: 300
+  sound_file: data/alarm.wav
+  popup: true
+  discord:
+    enabled: true
+    send_suspect: true
+    attach_raw_fullwindow: true
+    max_file_mb: 8
+    timeout_s: 10
+    max_retries: 4
+    outbox_dir: outbox/
+    flush_every_s: 60
+  telegram:
+    enabled: false
+    send_photo: true
+storage:
+  evidence_dir: evidences/
+  retention_days: 30
+  max_evidence_gb: 2.0
+  janitor_interval_s: 600
+debug:
+  save_unmatched_crops: false
+  save_train_frames: false
+  train_frames_every_s: 3
+gpu:
+  device: 0
+  half: true
+  vram_budget_gb: 5.0

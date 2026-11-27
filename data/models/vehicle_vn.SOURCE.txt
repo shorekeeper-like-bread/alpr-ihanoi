@@ -1,0 +1,7 @@
+vehicle_vn.pt / vehicle_vn.onnx — tầng XE đang dùng (detector.vehicle_model).
+YOLO11n (khởi tạo từ yolo11n.pt COCO) fine-tune 2026-11-26 trên 1429 khung camera iHanoi thật (95 camera, đêm + sáng),
+nhãn giả từ thầy yolo11x.pt (3 lượt: 1088+TTA, 1600, chia 2x2 ô; WBF; ngưỡng 0.25), 40 epoch, freeze 0, AdamW lr0 0.001,
+val = 22 camera không có trong train. Lớp giữ chỉ số COCO (0 person, 2 car, 3 motorcycle, 5 bus, 7 truck).
+So với yolo11n gốc qua đúng pipeline (chia ô 2x2, 299 khung val, nhãn thầy yolo11x): recall 0.648 → 0.724, precision 0.666 → 0.646;
+hết lỗi nhận mặt tiền cửa hàng là xe tải. ONNX xuất ở 704x1088 (tools/export_engines.py --only onnx --model xe).
+Quay về model gốc: đổi config detector.vehicle_model thành data/models/yolo11n.engine.

@@ -1,0 +1,2 @@
+# Watchlist xe mất cắp — chép file này thành stolen_vehicles.txt rồi ghi mỗi dòng 1 biển (comment sau dấu '#')
+# CHỈ ghi biển xe bị mất cắp có căn cứ (xe của bạn, hoặc thông tin truy tìm do cơ quan chức năng/chủ xe công bố).
