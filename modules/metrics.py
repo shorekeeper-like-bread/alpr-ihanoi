@@ -123,6 +123,9 @@ class Metrics:
             "alert_latency_p95_s": pct(p.alerter.latencies, 95),
             "thread_restarts": p.supervisor.restarts_total if p.supervisor else 0,
         }
+        ow = getattr(p, "ocr_worker", None)
+        if ow is not None and getattr(ow, "history", None) is not None:
+            snap["fused_tried"], snap["fused_valid"] = ow.stats["fused_tried"], ow.stats["fused_valid"]
         if getattr(p, "train_frames_saved", 0):
             snap["train_frames_saved"] = p.train_frames_saved
         rot = getattr(p.source, "rotator", None)
@@ -146,6 +149,9 @@ class Metrics:
                  s["vram_app_mb"], s["vram_used_mb"], s["vram_torch_reserved_mb"], s["ram_mb"], s["vehicles"],
                  s["plates"], s["ocr_valid"],          # số lần đọc ra chuỗi đúng định dạng biển (chỉ đếm, không log chuỗi)
                  s["alerts"], s["suspects"], s["alert_latency_p95_s"])
+        if s.get("fused_tried"):
+            log.info("Trộn khung: thử %d ảnh trộn, đọc ra %d (khi khung riêng lẻ không đọc được)",
+                     s["fused_tried"], s["fused_valid"])
         if "train_frames_saved" in s:
             log.info("Thu dữ liệu train: đã lưu %d frame vào debug_crops/train/images", s["train_frames_saved"])
         return s
