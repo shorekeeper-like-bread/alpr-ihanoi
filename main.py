@@ -174,7 +174,8 @@ class Pipeline:
                                                     self.root / e.superres.model),
                                   cfg.detector.min_plate_h_px, cfg.ocr.two_line_aspect_max,
                                   min_two_line_h_px=cfg.ocr.min_two_line_h_px)
-        self.ocr_worker = OcrWorker(self.reader, q["crop"], q["read"], self.stop_event, cfg.ocr.batch_size)
+        self.ocr_worker = OcrWorker(self.reader, q["crop"], q["read"], self.stop_event, cfg.ocr.batch_size,
+                                    fusion=cfg.ocr.fusion)
         # ---- T3
         self.watchlist = WatchlistManager(self.root / cfg.watchlist.path, cfg.watchlist.fuzzy_threshold,
                                           cfg.watchlist.reload_every_s)

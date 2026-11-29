@@ -289,10 +289,46 @@ class OcrWorker:
     """T2: crop_q → PlateReader (batch ≤ batch_size hoặc chờ ≤ 50ms) → read_q. Sentinel None đi tiếp sang T3."""
 
     def __init__(self, reader: PlateReader, crop_q: "queue.Queue", read_q: "queue.Queue",
-                 stop_event: threading.Event, batch_size: int = 16, wait_s: float = BATCH_WAIT_S):
+                 stop_event: threading.Event, batch_size: int = 16, wait_s: float = BATCH_WAIT_S, fusion=None):
+        """fusion: OcrConfig.fusion (enabled/when/min_frames/...) — trộn nhiều khung cùng track rồi đọc lại."""
         self.reader, self.crop_q, self.read_q = reader, crop_q, read_q
         self.stop_event, self.batch_size, self.wait_s = stop_event, batch_size, wait_s
-        self.stats = {"batches": 0, "reads_out": 0, "dropped_invalid": 0, "errors": 0, "reads_dropped_queue": 0}
+        self.fusion = fusion if fusion is not None and fusion.enabled else None
+        self.history = None
+        if self.fusion is not None:
+            from modules.fusion import FrameHistory
+            self.history = FrameHistory(self.fusion.max_frames, self.fusion.max_age_s)
+        self.stats = {"batches": 0, "reads_out": 0, "dropped_invalid": 0, "errors": 0, "reads_dropped_queue": 0,
+                      "fused_tried": 0, "fused_valid": 0}
+
+    def _fused_reads(self, batch: list, reads: list) -> list:
+        """Với crop (track tin cậy) cần trộn → đọc ảnh trộn từ các khung gần nhất. Trả list cùng độ dài batch."""
+        from modules.fusion import fuse
+        f = self.fusion
+        out: list = [None] * len(batch)
+        todo, imgs = [], []
+        for i, (c, r) in enumerate(zip(batch, reads)):
+            if c.track_id is None or not c.tracking_reliable or c.crop is None or c.crop.size == 0:
+                continue
+            hist = self.history.add((c.camera_id, int(c.track_id)), c.crop)
+            if len(hist) < f.min_frames or (f.when == "fail" and r is not None and r.valid):
+                continue
+            fr = fuse(hist, f.min_frames, f.min_corr, f.sharpen)
+            if fr is None:
+                continue
+            todo.append(i)
+            imgs.append(fr.image)
+        if imgs:
+            self.stats["fused_tried"] += len(imgs)
+            for i, rd in zip(todo, self.reader.read_many(imgs)):
+                out[i] = rd
+        return out
+
+    def _emit(self, c, r) -> None:
+        self.stats["reads_out"] += 1
+        self.stats["reads_dropped_queue"] += put_drop_oldest(self.read_q, PlateReadItem(
+            c.camera_id, c.track_id, r.text, r.conf, r.corrections, c.crop, c.plate_box, c.vehicle_box,
+            c.vehicle_cls, c.timestamp, c.tracking_reliable, c.frame))
 
     def _process(self, batch: list) -> None:
         try:
@@ -302,14 +338,21 @@ class OcrWorker:
             log.exception("Lỗi OCR batch (%d crop)", len(batch))
             return
         self.stats["batches"] += 1
-        for c, r in zip(batch, reads):
-            if r is None or not r.valid:
+        fused: list = [None] * len(batch)
+        if self.history is not None:
+            try:
+                fused = self._fused_reads(batch, reads)
+            except Exception:  # noqa: BLE001 — lỗi trộn ảnh không được làm mất lần đọc thường
+                self.stats["errors"] += 1
+                log.exception("Lỗi trộn khung")
+        for c, r, fr in zip(batch, reads, fused):
+            if r is not None and r.valid:
+                self._emit(c, r)
+            if fr is not None and fr.valid:
+                self.stats["fused_valid"] += 1
+                self._emit(c, fr)          # evidence vẫn là crop GỐC của khung này, chỉ chữ lấy từ ảnh trộn
+            if (r is None or not r.valid) and (fr is None or not fr.valid):
                 self.stats["dropped_invalid"] += 1      # huỷ crop (Mục 4.2), không log chuỗi
-                continue
-            self.stats["reads_out"] += 1
-            self.stats["reads_dropped_queue"] += put_drop_oldest(self.read_q, PlateReadItem(
-                c.camera_id, c.track_id, r.text, r.conf, r.corrections, c.crop, c.plate_box, c.vehicle_box,
-                c.vehicle_cls, c.timestamp, c.tracking_reliable, c.frame))
 
     def run(self) -> None:
         done = False

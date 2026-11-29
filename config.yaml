@@ -52,6 +52,12 @@ ocr:
   batch_size: 16
   two_line_aspect_max: 2.0
   min_two_line_h_px: 20     # biển 2 dòng thấp hơn → không OCR. 32 với rapidocr (sai 5/5 dưới 32px); consensus 26/11: 2 dòng 20px đúng 22/22, 28px 143/146 → 20
+  fusion:                   # trộn nhiều khung CÙNG track rồi đọc lại (modules/fusion.py; không bịa chi tiết như AI phóng to)
+    enabled: true           # 29/11 tools/eval_fusion.py, 400 biển Kaggle giữ riêng ×5 khung: đúng 28px 128→141, 20px 57→74,
+    when: fail              #   16px 28→35; sai 3→6 / 7→9 / 1→2 (đúng/có kết quả ~ như cũ). fail = chỉ khi khung đó đọc không ra
+    min_frames: 3
+    max_frames: 6
+    max_age_s: 3.0
 aggregator:
   track_timeout_s: 4        # tăng 15 nếu web refresh chậm
   max_reads_per_track: 8

@@ -202,6 +202,8 @@ chưa chắc thì đọc theo cả hai cách và để kiểm tra định dạng
 | `tools\build_plate_dataset.py extract\|build` | Giải nén an toàn + gộp dataset biển ngoài (YOLO) có bản "camera xa" |
 | `tools\train_plate_ocr.py` | Train bộ đọc chữ biển VN (CRNN) → `data\models\plate_ocr_crnn.onnx` |
 | `tools\eval_ocr.py` | Đo độ chính xác đọc biển trên crop có nhãn (theo cỡ, theo cổng an toàn, theo backend) |
+| `tools\eval_fusion.py` | Đo lợi ích trộn nhiều khung cùng biển (`ocr.fusion`): đúng/sai/không ra theo track, theo cỡ biển |
+| `tools\video_sharpness.py [--full]` | Đo độ phân giải hiệu dụng của video iHanoi trên điện thoại (màn dọc vs toàn màn hình) |
 | `tools\watch_alerts.py [--timeout N]` | Chờ cảnh báo mới (CSV) → in ALERT_JSON rồi thoát (Claude chuyển vào chat) |
 | `tools\send_discord_image.py <ảnh...> [--text ...] [--dry-run]` | Gửi ảnh (≤10) về Discord qua webhook trong ENV; chặn ảnh `debug_crops\` (biển không khớp) |
 
@@ -232,3 +234,11 @@ chưa chắc thì đọc theo cả hai cách và để kiểm tra định dạng
 - Riêng nguồn iHanoi: hệ thống điều khiển app như 1 người xem (1 luồng xem tại 1 thời điểm, tự mở lại khi app thoát sau
   ~90s). Việc tự động hoá app có thể không phù hợp điều khoản của app — người dùng đã được thông báo và tự chịu trách nhiệm.
   Muốn trích xuất đoạn ghi camera quá khứ: chỉ Công an/cơ quan quản lý camera làm được.
+
+## Làm nét: trộn nhiều khung cùng biển (`ocr.fusion`)
+
+Biển nhỏ trên video nén mạnh: mỗi khung nhiễu một kiểu. `modules/fusion.py` giữ tối đa 6 crop gần nhất của CÙNG một xe
+(theo track, chỉ trong RAM, tự xoá sau 3 s), căn chỉnh bằng ECC, lấy trung bình rồi đọc lại khi khung hiện tại đọc
+không ra. Không dùng AI phóng to (dễ tự vẽ sai ký tự). Ảnh bằng chứng vẫn là crop gốc. Đo 29/11 bằng
+`tools\eval_fusion.py` (400 biển Kaggle giữ riêng, mỗi biển 5 khung giả lập): số track đọc đúng 28 px 128→141,
+20 px 57→74, 16 px 28→35; đọc sai 3→6, 7→9, 1→2.

@@ -193,6 +193,17 @@ class EnhancerConfig(_Strict):
         return v
 
 
+class FusionConfig(_Strict):
+    # Trộn nhiều khung của CÙNG 1 biển (cùng track) rồi đọc lại — modules/fusion.py. Không bịa chi tiết như AI phóng to.
+    enabled: bool = False
+    when: Literal["fail", "always"] = "fail"     # fail: chỉ khi khung hiện tại đọc không ra; always: mọi khung (tốn OCR gấp đôi)
+    min_frames: int = Field(default=3, ge=2, le=16)
+    max_frames: int = Field(default=6, ge=2, le=32)
+    max_age_s: float = Field(default=3.0, gt=0)
+    min_corr: float = Field(default=0.75, ge=0, le=1)
+    sharpen: float = Field(default=0.5, ge=0, le=3)
+
+
 class OcrConfig(_Strict):
     # rapidocr: PP-OCRv6 chữ chung · crnn: bộ đọc biển VN tự train (tools/train_plate_ocr.py) · consensus: cả hai phải
     # đọc RA CÙNG chữ mới nhận (ít báo nhầm nhất) · paddle: Plan A (bị Smart App Control chặn trên máy này)
@@ -205,6 +216,7 @@ class OcrConfig(_Strict):
     # 14–32 px (mỗi dòng 7–16 px) → 0/5 lần "hợp lệ" là đúng (vd "30X-xxx.xx" → <chuỗi sai>), còn biển 1 dòng ≥ 12 px
     # đọc đúng 14/14. Đánh giá P4 (biển giả): 2 dòng ≥ 32 px mới đúng ≥ 90%. 0 = tắt.
     min_two_line_h_px: int = Field(default=32, ge=0)
+    fusion: FusionConfig = FusionConfig()
 
 
 # ---------------------------------------------------------------- aggregator / watchlist
