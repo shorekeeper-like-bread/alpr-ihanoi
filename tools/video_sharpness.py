@@ -90,8 +90,8 @@ def main() -> int:
             crop = tuple(int(v) for v in a.crop.split(","))
         elif getattr(pr, "video_crop", None):
             crop = tuple(pr.video_crop)
-            if (H < W) != (crop[1] < crop[0]):
-                print(f"Màn {W}x{H} khác hướng với video_crop {crop[:2]} (đang xoay ngang?) → đo cả màn hình")
+            if crop[2] + crop[0] > W or crop[3] + crop[1] > H:
+                print(f"video_crop {crop} nằm ngoài màn {W}x{H} (đang xoay ngang?) → đo cả màn hình")
                 crop = None
     if crop:
         cw, ch, x, y = crop
