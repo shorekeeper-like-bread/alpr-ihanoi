@@ -689,7 +689,7 @@ def make_phone_capture(cfg, root: str | Path = ".", camera_id: str = "phone"):
     """Nguồn hình của điện thoại KHÔNG xoay vòng (camera đang mở sẵn): adb screencap hoặc cửa sổ scrcpy (mss)."""
     from modules.sources.mss_source import MssSource
     pr = cfg.phone_rotation
-    if pr.capture == "adb":
+    if pr.capture in ("adb", "scrcpy"):
         from modules.sources.adb_source import AdbScreenSource
         adb = Path(pr.adb_path)
         if not adb.is_absolute():
@@ -697,6 +697,10 @@ def make_phone_capture(cfg, root: str | Path = ".", camera_id: str = "phone"):
         crop = pr.video_crop or _crop_from_mirror_json(root)
         if crop is None:
             log.warning("Chưa có vùng video (phone_rotation.video_crop / phone_mirror.json) — dùng cả màn hình điện thoại")
+        if pr.capture == "scrcpy":
+            from modules.sources.scrcpy_source import ScrcpyStreamSource
+            return ScrcpyStreamSource(str(adb), crop, camera_id=camera_id, serial=pr.serial, rows=pr.adb_raw_rows,
+                                      max_fps=pr.scrcpy_max_fps, bit_rate=pr.scrcpy_bit_rate)
         return AdbScreenSource(str(adb), crop, camera_id=camera_id, workers=pr.adb_workers, serial=pr.serial,
                                fmt=pr.adb_format, raw_rows=pr.adb_raw_rows)
     return MssSource(cfg.source.window_title, cfg.source.cameras, expected_window_size=cfg.source.window_size)

@@ -26,7 +26,7 @@ phone_rotation:  # xoay vòng camera trong app iHanoi (app tự thoát màn came
   priority_min_score: 50
   priority_repeat: 3
   freeze_skip_s: 20 # video trong app đứng hình (khung y hệt) ≥ 20s → sang camera kế (26/11: C069.10 đứng ~45s/80s); 0 = tắt
-  capture: adb      # adb: screencap, không cần cửa sổ (bền 24/24) · window: cửa sổ scrcpy + mss (~10 fps, phải luôn hiện)
+  capture: scrcpy   # 29/11: scrcpy = luồng video H.264 (~7 khung mới/s) · adb: screencap, không cần cửa sổ (bền 24/24) · window: cửa sổ scrcpy + mss (~10 fps, phải luôn hiện)
   adb_workers: 3
   adb_format: raw   # raw RGBA không nén: 2.88 ảnh/s vs PNG 1.48 (đo 26/11, app đang phát video); png = như cũ
   adb_raw_rows: 1160 # hàng 0..1160 = thanh trạng thái + video (224..928) + tên/mã/địa chỉ camera (y≈984–1118)

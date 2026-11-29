@@ -242,3 +242,11 @@ Biển nhỏ trên video nén mạnh: mỗi khung nhiễu một kiểu. `modules
 không ra. Không dùng AI phóng to (dễ tự vẽ sai ký tự). Ảnh bằng chứng vẫn là crop gốc. Đo 29/11 bằng
 `tools\eval_fusion.py` (400 biển Kaggle giữ riêng, mỗi biển 5 khung giả lập): số track đọc đúng 28 px 128→141,
 20 px 57→74, 16 px 28→35; đọc sai 3→6, 7→9, 1→2.
+
+## Lấy hình nhanh hơn: luồng video scrcpy (`phone_rotation.capture: scrcpy`)
+
+Video camera trong app iHanoi chỉ cập nhật khoảng 4–8 khung/giây, nên 60 fps là không thể. Cách chụp từng ảnh
+`adb screencap` chỉ lấy được khoảng 1,7–2,9 ảnh/s. `modules/sources/scrcpy_source.py` chạy scrcpy-server (file có sẵn
+cạnh `adb.exe`) để điện thoại nén H.264 bằng phần cứng, rồi giải mã bằng FFmpeg có sẵn trong OpenCV, không cần cài
+thêm gì. Luồng tự dựng lại khi rớt USB. Đo 29/11 trên cùng vòng camera ban đêm: khung nhận 105 → 355/phút,
+khung đưa vào YOLO 76 → 294/phút, biển phát hiện 27 → 136/phút. Muốn quay về cách cũ thì đặt `capture: adb`.

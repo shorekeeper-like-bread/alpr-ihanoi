@@ -70,7 +70,11 @@ class PhoneRotationConfig(_Strict):
     serial: str | None = None
     # adb: lấy hình bằng adb screencap (KHÔNG cần cửa sổ trên PC, ~6 fps với 3 luồng) — mặc định, bền cho 24/24.
     # window: chụp cửa sổ scrcpy bằng mss (~10 fps) nhưng cửa sổ phải LUÔN hiện, không bị che/thu nhỏ.
-    capture: Literal["adb", "window"] = "adb"
+    # adb: chụp từng ảnh screencap (~2.5 ảnh/s) · scrcpy: luồng video H.264 (~7 khung video mới/s, modules/sources/
+    # scrcpy_source.py) · window: cửa sổ scrcpy + mss (cũ)
+    capture: Literal["adb", "scrcpy", "window"] = "adb"
+    scrcpy_max_fps: int = Field(default=30, ge=1, le=60)
+    scrcpy_bit_rate: int = Field(default=16_000_000, ge=1_000_000, le=100_000_000)
     adb_workers: int = Field(default=3, ge=1, le=6)
     # png: `screencap -p` (điện thoại nén PNG, ~1.4s/ảnh khi app phát video) · raw: RGBA không nén, chỉ adb_raw_rows hàng
     # đầu màn hình (None = cả màn) — đo 26/11: raw 0..1160 nhanh ~2x PNG. Định dạng lạ → tự quay về png.
