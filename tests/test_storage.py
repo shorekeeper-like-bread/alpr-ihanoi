@@ -46,6 +46,12 @@ def test_empty_day_dirs_removed(tmp_path):
     assert not (ev / "2026-01-01").exists()
 
 
+def test_gitkeep_is_never_deleted(tmp_path):
+    keep = mk(tmp_path / "evidences" / ".gitkeep", size=0, age_days=300)
+    Janitor(tmp_path / "evidences", tmp_path / "ob", retention_days=30).run_once()
+    assert keep.exists()
+
+
 def test_debug_crops_24h_and_500mb(tmp_path):
     dbg = tmp_path / "debug_crops"
     old = mk(dbg / "a.jpg", age_days=1.5)

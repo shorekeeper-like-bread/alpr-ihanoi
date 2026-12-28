@@ -98,7 +98,11 @@ def test_main_graceful_shutdown_within_5s(tmp_path):
     (tmp_path / "wl.txt").write_text("30A99999\n", encoding="utf-8")
     cfgp = tmp_path / "cfg.yaml"
     cfgp.write_text(yaml.safe_dump(raw, allow_unicode=True), encoding="utf-8")
-    env = dict(os.environ, PYTHONIOENCODING="utf-8", ALPR_LOG_DIR=str(tmp_path / "logs"))  # không ghi vào logs/ thật
+    env = dict(os.environ, PYTHONIOENCODING="utf-8", ALPR_ROOT=str(tmp_path))  # không ghi, không dọn thư mục thật
+    old = tmp_path / "evidences" / "2026-01-01" / "evidence_old.jpg"
+    old.parent.mkdir(parents=True)
+    old.write_bytes(b"x")
+    os.utime(old, (0, 0))
     env.pop("ALPR_DISCORD_WEBHOOK", None)
     p = subprocess.Popen([sys.executable, str(ROOT / "main.py"), "--config", str(cfgp), "--replay", str(rep),
                           "--replay-refresh", "0.5", "--no-sound", "--no-popup", "--metrics-every", "5"],
@@ -129,6 +133,7 @@ def test_main_graceful_shutdown_within_5s(tmp_path):
     assert p.returncode == 0, text[-2000:]
     assert dt <= 5.0 + 1.0, f"thoát mất {dt:.1f}s"          # +1s: khởi động/huỷ interpreter
     assert "Đã dừng trong" in text and "CRASH" not in text
+    assert not old.exists() and (tmp_path / "logs" / "app.log").is_file()   # janitor + log làm việc trong ALPR_ROOT
 
 
 def test_health_check_warns_after_15_minutes_without_camera(caplog, monkeypatch):

@@ -44,7 +44,7 @@ def _files(root: Path) -> list[tuple[float, int, Path]]:
     if not root.is_dir():
         return out
     for p in root.rglob("*"):
-        if p.is_file():
+        if p.is_file() and p.name != ".gitkeep":      # file giữ chỗ của Git, không phải dữ liệu
             try:
                 st = p.stat()
                 out.append((st.st_mtime, st.st_size, p))

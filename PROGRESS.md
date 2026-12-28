@@ -157,7 +157,7 @@ Chạy `main.py` trên điện thoại thật (220 camera iHanoi), theo dõi log
    `adb_raw_rows: 1160`: `screencap | head -c N` lấy RGBA không nén của hàng 0..1160 (video 224..928 + tên/mã/địa chỉ
    camera y≈984–1118 → bằng chứng vẫn là vùng màn hình THẬT). Đo cùng điều kiện: **2.88 ảnh/s vs PNG 1.48**; chạy thật
    ~2.9 khung/s (trước ~2). Định dạng lạ → tự về PNG; màn đổi kích thước → thăm dò lại.
-4. Test ghi lẫn vào `logs/app.log` thật (test A7 chạy main.py) → `ALPR_LOG_DIR` (test đặt thư mục tạm).
+4. Test ghi lẫn vào `logs/app.log` thật (test A7 chạy main.py) → `ALPR_LOG_DIR` (test đặt thư mục tạm; từ 28/12 thay bằng `ALPR_ROOT`, gồm cả evidences/, outbox/, debug_crops/).
 5. Ctrl+C in nhầm "Nguồn đã hết dữ liệu" → kiểm `stop_event` trước.
 6. Console nhiễu mỗi lần chạy: ORT in "PyTorch uses CUDA 12.x ... install PyTorch for CUDA 13.x" và 5 dòng
    "[W:onnxruntime] No registered plugin EP device found for 'CUDAExecutionProvider'" (vô hại, CUDA EP vẫn chạy) →

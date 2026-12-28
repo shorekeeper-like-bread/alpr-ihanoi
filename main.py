@@ -409,13 +409,15 @@ def main() -> int:
     from modules.alerter import StorageGuard
     from modules.config import load_config_or_exit
     from modules.logging_setup import setup_logging
-    setup_logging(os.environ.get("ALPR_LOG_DIR") or ROOT / "logs")   # test đặt ALPR_LOG_DIR → không ghi lẫn log thật
+    # Test đặt ALPR_ROOT = thư mục tạm: janitor xoá file cũ trong evidences/, debug_crops/ của root, không được đụng bản thật
+    root = Path(os.environ.get("ALPR_ROOT") or ROOT)
+    setup_logging(root / "logs")
     cfg = load_config_or_exit(a.config)
     if a.collect_train:
         cfg.debug = cfg.debug.model_copy(update={"save_train_frames": True})
     log.info("ALPR khởi động · nguồn %s · OCR %s · watchlist %s", "replay" if a.replay else cfg.source.type,
              cfg.ocr.backend, cfg.watchlist.path)
-    g = StorageGuard(ROOT)
+    g = StorageGuard(root)
     log.info("Ổ đĩa trống %.1f GB", g.free() / 1024**3)
     g.can_write()
     source = None
@@ -424,7 +426,7 @@ def main() -> int:
         cams = cfg.source.cameras if len(cfg.source.cameras) == 1 and cfg.source.type != "phone" else None
         source = ReplaySource(a.replay, a.replay_refresh or cfg.source.replay_refresh_s, cameras=cams,
                               crop_rois=cfg.source.replay_crop_rois, loop=cfg.source.replay_loop)
-    p = Pipeline(cfg, ROOT, source=source, sound=not a.no_sound, popup=False if a.no_popup else None, view=a.view)
+    p = Pipeline(cfg, root, source=source, sound=not a.no_sound, popup=False if a.no_popup else None, view=a.view)
     install_signal_handlers(p.stop_event)
     rc = p.run(a.duration or None, a.metrics_every)
     if p.supervisor.fatal:
