@@ -1,5 +1,7 @@
 # ALPR iHanoi: Vietnamese licence plate recognition on low-quality traffic video
 
+[![CI](https://github.com/shorekeeper-like-bread/alpr-ihanoi/actions/workflows/ci.yml/badge.svg)](https://github.com/shorekeeper-like-bread/alpr-ihanoi/actions/workflows/ci.yml)
+
 Reads Vietnamese licence plates from traffic camera video on one Windows PC and raises an alert when a plate is on a watchlist of stolen vehicles. Everything runs locally on an NVIDIA GPU.
 
 The hard part is the video. Hanoi's public traffic cameras are shown inside a phone app, heavily compressed, and half of the detected plates are 17 pixels tall or less. The project is mostly about reading what can be read and **refusing to guess the rest**, because a wrong plate points at an innocent person.
@@ -23,6 +25,8 @@ Each stage runs in its own thread with bounded queues, and a supervisor restarts
 ## Measured results (November 2026)
 
 **Reading accuracy** on 1,007 real plates kept out of training. The figures are the share of *accepted* reads that are correct:
+
+![Accuracy of accepted reads by plate height: requiring both readers to agree gives 91 to 98 percent, general OCR alone 36 to 72 percent](docs/images/accuracy.svg)
 
 | Plate height | General OCR alone | Both readers must agree |
 |---|---|---|
@@ -66,7 +70,7 @@ python main.py --config config.public.yaml --replay path\to\pictures --view
 
 This setup uses the general OCR alone, so expect the middle column of the table above and not the right one. To train your own weights, see [docs/OPERATIONS.md](docs/OPERATIONS.md#training).
 
-Tests: `python -m pytest`. The end-to-end tests need the two models above and a GPU.
+Tests: `python -m pytest`. The end-to-end tests need the two models above and a GPU; without them they are skipped, and that is how CI runs them.
 
 ## Privacy and legal limits
 
